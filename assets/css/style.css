@@ -2070,3 +2070,84 @@ legend {
 /* ==================================================
    END OF NEXORA LUXURY PROFESSIONAL CSS
 ================================================== */
+/* NEXORA CINEMATIC INTRO SCREEN */
+
+#intro-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: #080F29;
+    overflow: hidden;
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+#intro-screen::backdrop {
+    background: #080F29;
+}
+
+#splash-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #080F29;
+}
+
+#skip-intro {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    z-index: 10;
+    padding: 14px 25px;
+    background: rgba(8, 15, 41, 0.65);
+    color: #E5CFA0;
+    border: 1px solid #C6A66B;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: 0.3s ease;
+}
+
+#skip-intro:hover {
+    background: #C6A66B;
+    color: #080F29;
+}
+
+#intro-screen.fade-out {
+    opacity: 0;
+}
+
+body.intro-playing {
+    overflow: hidden;
+}
+
+.hero .video-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    #skip-intro {
+        right: 20px;
+        bottom: 25px;
+        padding: 12px 20px;
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #intro-screen {
+        transition: none;
+    }
+}
+
+/* END OF CINEMATIC INTRO CSS */

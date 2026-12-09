@@ -35,6 +35,24 @@
 </head>
 
 <body>
+    <!-- NEXORA Cinematic Intro Screen -->
+
+<dialog id="intro-screen"
+        aria-label="NEXORA introductory video">
+
+    <video id="splash-video"
+           autoplay
+           muted
+           playsinline
+           preload="none"
+           data-src="./videointro.mp4">
+    </video>
+
+    <button id="skip-intro" type="button">
+        SKIP INTRO &#8594;
+    </button>
+
+</dialog>
 
     <!-- Accessibility -->
     <a href="#main-content" class="skip-link">
@@ -135,20 +153,7 @@
         <!-- Cinematic Hero Section -->
         <section class="hero" id="home">
 
-          <video class="hero-video"
-       id="intro-video"
-       autoplay
-       muted
-       loop
-       playsinline
-       preload="auto"
-       aria-hidden="true">
-
-    <source src="./videointro.mp4" type="video/mp4">
-
-</video>
-            </video>
-
+         
             <div class="hero-overlay"></div>
 
             <div class="hero-decoration"></div>
