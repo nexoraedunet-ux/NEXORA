@@ -2151,3 +2151,67 @@ body.intro-playing {
 }
 
 /* END OF CINEMATIC INTRO CSS */
+/* NEXORA FULLSCREEN INTRO FIX */
+
+#intro-screen[open] {
+    position: fixed !important;
+    inset: 0 !important;
+
+    width: 100vw !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+
+    background: #000000;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 99999;
+    box-sizing: border-box;
+}
+
+#intro-screen:not([open]) {
+    display: none !important;
+}
+
+#intro-screen::backdrop {
+    background: #000000;
+}
+
+#splash-video {
+    position: absolute !important;
+    inset: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    background: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+#skip-intro {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    z-index: 100000;
+}
+
+body.intro-playing {
+    overflow: hidden !important;
+}
