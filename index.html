@@ -31,7 +31,65 @@
 
     <!-- JavaScript -->
     <script src="assets/js/script.js" defer></script>
+<style>
+    #intro-screen[open] {
+        position: fixed !important;
+        inset: 0 !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+        max-width: none !important;
+        max-height: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        background: #000000 !important;
+        overflow: hidden !important;
+        z-index: 999999 !important;
+        display: block !important;
+    }
 
+    #intro-screen:not([open]) {
+        display: none !important;
+    }
+
+    #intro-screen::backdrop {
+        background: #000000 !important;
+    }
+
+    #splash-video {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: none !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        object-position: center !important;
+        background: #000000 !important;
+    }
+
+    #skip-intro {
+        position: absolute !important;
+        right: 30px !important;
+        bottom: 30px !important;
+        z-index: 999999 !important;
+        padding: 15px 25px;
+        color: #E5CFA0;
+        background: #080F29;
+        border: 1px solid #C6A66B;
+        cursor: pointer;
+    }
+
+    #intro-screen.fade-out {
+        opacity: 0;
+        transition: opacity 0.8s ease;
+    }
+
+    body.intro-playing {
+        overflow: hidden !important;
+    }
+</style>
 </head>
 
 <body>
