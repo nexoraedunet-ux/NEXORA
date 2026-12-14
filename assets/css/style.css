@@ -2215,3 +2215,164 @@ body.intro-playing {
 body.intro-playing {
     overflow: hidden !important;
 }
+
+
+/* ==========================================
+   NEXORA LUXURY STUDENT PHOTO DESIGN
+   THONBURI UNIVERSITY
+========================================== */
+
+/* HERO BACKGROUND */
+
+#home.has-hero-photo {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#home.has-hero-photo .hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(8, 15, 41, 0.92),
+        rgba(8, 15, 41, 0.45)
+    );
+}
+
+/* ABOUT STUDENT PHOTO */
+
+.about-image img.nexora-team-photo {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #C6A66B;
+    border-radius: 4px;
+}
+
+/* LUXURY CARD PHOTOS */
+
+.nexora-card-photo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    margin-bottom: 24px;
+    background: #080F29;
+    border: 1px solid #C6A66B;
+    border-radius: 4px;
+}
+
+.nexora-card-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    transition: transform 0.7s ease;
+}
+
+/* CINEMATIC GRADIENT */
+
+.nexora-card-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(8, 15, 41, 0.25),
+        transparent 50%
+    );
+    pointer-events: none;
+}
+
+/* PHOTO HOVER ANIMATION */
+
+.has-student-photo:hover .nexora-card-photo img {
+    transform: scale(1.06);
+}
+
+/* SERVICE CARD DESIGN */
+
+.service-card.has-student-photo {
+    border: 1px solid #DFD4BE;
+    transition: all 0.4s ease;
+}
+
+.service-card.has-student-photo:hover {
+    border-color: #C6A66B;
+    box-shadow: 0 20px 45px rgba(8, 15, 41, 0.15);
+}
+
+/* UNIVERSITY CARDS */
+
+.destination-card.has-student-photo {
+    justify-content: flex-start;
+}
+
+.destination-card .nexora-card-photo {
+    aspect-ratio: 3 / 4;
+}
+
+.destination-card.has-student-photo > svg {
+    position: static;
+    margin-bottom: 15px;
+}
+
+/* ACADEMIC PROGRAMS */
+
+#programs .nexora-card-photo {
+    aspect-ratio: 4 / 5;
+}
+
+/* SCHOLARSHIP CARDS */
+
+#scholarships .nexora-card-photo {
+    aspect-ratio: 4 / 5;
+}
+
+/* APPLICATION JOURNEY */
+
+#applications .nexora-card-photo {
+    aspect-ratio: 4 / 3;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #home.has-hero-photo {
+        background-position: center;
+    }
+
+    #home.has-hero-photo .hero-overlay {
+        background: rgba(8, 15, 41, 0.72);
+    }
+
+    .nexora-card-photo {
+        aspect-ratio: 4 / 5;
+        margin-bottom: 18px;
+    }
+
+    .about-image img.nexora-team-photo {
+        aspect-ratio: 4 / 5;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nexora-card-photo img {
+        transition: none;
+    }
+
+    .has-student-photo:hover .nexora-card-photo img {
+        transform: none;
+    }
+
+}
+

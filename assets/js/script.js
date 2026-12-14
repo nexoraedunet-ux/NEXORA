@@ -128,3 +128,133 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ==================================================
    END OF NEXORA CINEMATIC INTRO JAVASCRIPT
 ================================================== */
+
+/* ==========================================
+   NEXORA SMART STUDENT PHOTO SYSTEM
+   THONBURI UNIVERSITY
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const base = "./assets/images/";
+
+    function addPhotos(selector, folder, files) {
+
+        document.querySelectorAll(selector).forEach((card, i) => {
+
+            if (!files[i]) return;
+            if (card.querySelector(".nexora-card-photo")) return;
+
+            const img = new Image();
+
+            img.alt = "";
+            img.decoding = "async";
+
+            img.onload = () => {
+
+                const wrapper = document.createElement("div");
+
+                wrapper.className = "nexora-card-photo";
+
+                wrapper.appendChild(img);
+
+                card.prepend(wrapper);
+
+                card.classList.add("has-student-photo");
+
+            };
+
+            img.src = base + folder + "/" + files[i];
+
+        });
+
+    }
+
+    /* HERO BACKGROUND */
+
+    const hero = document.querySelector("#home.hero");
+
+    if (hero) {
+
+        const photo = new Image();
+
+        photo.onload = () => {
+
+            hero.style.backgroundImage = `url("${photo.src}")`;
+
+            hero.classList.add("has-hero-photo");
+
+        };
+
+        photo.src = base + "hero/hero.jpg";
+
+    }
+
+    /* ABOUT PHOTO */
+
+    const about = document.querySelector(".about-image img");
+
+    if (about) {
+
+        const photo = new Image();
+
+        photo.onload = () => {
+
+            about.src = photo.src;
+
+            about.alt = "Student group photo";
+
+            about.classList.add("nexora-team-photo");
+
+        };
+
+        photo.src = base + "about/team.jpg";
+
+    }
+
+    /* SERVICE CARDS */
+
+    addPhotos("#services .service-card", "services", [
+        "university.jpg",
+        "academic.jpg",
+        "scholarship.jpg",
+        "application.jpg",
+        "consultation.jpg",
+        "ai.jpg"
+    ]);
+
+    /* UNIVERSITY CARDS */
+
+    addPhotos("#universities .destination-card[data-tru-card]", "university", [
+        "history.jpg",
+        "faculties.jpg",
+        "campus-life.jpg",
+        "admissions.jpg"
+    ]);
+
+    /* ACADEMIC PROGRAMS */
+
+    addPhotos("#programs .service-card", "programs", [
+        "business.jpg",
+        "computing.jpg",
+        "engineering.jpg"
+    ]);
+
+    /* SCHOLARSHIPS */
+
+    addPhotos("#scholarships .service-card", "scholarships", [
+        "merit.jpg",
+        "financial.jpg",
+        "international.jpg"
+    ]);
+
+    /* APPLICATION JOURNEY */
+
+    addPhotos("#applications .journey-step", "journey", [
+        "discover.jpg",
+        "prepare.jpg",
+        "apply.jpg",
+        "achieve.jpg"
+    ]);
+
+});
