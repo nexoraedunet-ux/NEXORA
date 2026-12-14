@@ -1,0 +1,130 @@
+/* NEXORA V3 — Future Intelligence. Load AFTER style.css. */
+:root {
+  --navy:#070c19; --navy-light:#111d35; --burgundy:#7c5ce8; --burgundy-dark:#26174d;
+  --gold:#67e8f9; --gold-light:#a5f3fc; --gold-dark:#67e8f9;
+  --ivory:#090f20; --white:#f4f7ff; --text:#e5edf9; --muted:#b6c5dc;
+  --border:#344561; --heading-font:"Space Grotesk","Manrope","Noto Sans Thai","Noto Sans Myanmar",sans-serif;
+  --body-font:"Manrope","Noto Sans Thai","Noto Sans Myanmar",system-ui,sans-serif;
+  --nx-cyan:#67e8f9; --nx-violet:#a78bfa; --nx-panel:#101b31;
+  --nx-gradient:linear-gradient(120deg,#67e8f9,#a78bfa);
+  --shadow:0 18px 55px #0006; --transition:0.25s ease;
+  color-scheme:dark;
+}
+html {background:#070c19;}
+body {background:#070c19;color:var(--text);font-family:var(--body-font);}
+h1,h2,h3,h4,legend,.brand-name,.step-number,.service-number {font-family:var(--heading-font);font-weight:650;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible {outline:2px solid #a5f3fc;outline-offset:4px;}
+::selection {background:#67e8f9;color:#071324;}
+::-webkit-scrollbar-track {background:#070c19;}
+::-webkit-scrollbar-thumb {background:#4a7195;}
+/* Navigation */
+.top-bar {background:#080d1b;color:#a5f3fc;border-color:#28435b;}
+.header {background:rgba(9,15,30,.94);border-bottom:1px solid #34536a;box-shadow:0 8px 35px #0005;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);}
+.brand-name {color:#f4f7ff;letter-spacing:4px;text-shadow:0 0 20px #67e8f94a;}
+.brand-tagline {color:#a5f3fc;}
+.brand img,.footer-brand img,.portal-logo {border:1px solid #67e8f9;box-shadow:0 0 18px #67e8f933;}
+.nav-menu a {color:#d7e5f8;}
+.nav-menu a:hover,.nav-menu a.active {color:#a5f3fc;}
+.nav-menu a:not(.portal-btn)::after {background:var(--nx-gradient);box-shadow:0 0 12px #67e8f9;}
+.menu-toggle {color:#a5f3fc;border-color:#42627d;border-radius:10px;}
+.nav-menu .portal-btn,.nav-menu .portal-btn:hover {background:#14243b;color:#e8f7ff;border:1px solid #67e8f9;border-radius:9px;}
+/* Hero — existing JS continues to provide hero.jpg */
+#home.hero {background-color:#071324;background-size:cover;background-position:center;}
+#home.hero .hero-overlay,#home.has-hero-photo .hero-overlay {background:linear-gradient(90deg,rgba(4,10,24,.96),rgba(7,15,35,.77) 48%,rgba(15,17,45,.30)),linear-gradient(0deg,#070c19b0,transparent 60%);}
+.hero-content {z-index:1;}
+.hero h1 {font-size:clamp(42px,6.6vw,96px);font-weight:700;line-height:1.08;letter-spacing:-.045em;}
+.hero h1 span,.hero h1 em,.section-title em {color:#a5f3fc;font-style:normal;font-weight:650;}
+@supports ((background-clip:text) or (-webkit-background-clip:text)) {
+ .hero h1 span,.hero h1 em,.section-title em {background:var(--nx-gradient);-webkit-background-clip:text;background-clip:text;color:transparent;}
+}
+.hero-label,.scroll-indicator,.section-label {color:#a5f3fc;}
+.hero-description {color:#d8e4f6;}
+.hero-decoration,.hero-decoration::before,.hero-decoration::after {border-color:#67e8f933;}
+.hero-decoration {box-shadow:0 0 70px #67e8f91a,inset 0 0 60px #a78bfa15;}
+.nx-network {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;opacity:.7;}
+#home.hero::after {content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#67e8f910 1px,transparent 1px),linear-gradient(90deg,#67e8f910 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(90deg,transparent,#000);}
+/* Buttons */
+.btn,.register-btn {border-radius:10px;letter-spacing:.065em;}
+.btn-gold,.btn-dark {background:var(--nx-gradient);color:#071324;border-color:transparent;box-shadow:0 0 24px #67e8f92e;}
+.btn-gold:hover,.btn-dark:hover {background:linear-gradient(120deg,#a5f3fc,#c4b5fd);color:#071324;border-color:transparent;box-shadow:0 0 30px #67e8f94d;}
+.btn-outline,.register-btn {background:#101b3180;border-color:#67e8f9;color:#dffaff;}
+.btn-outline:hover,.register-btn:not(:disabled):hover {background:#a5f3fc;color:#071324;}
+/* All existing sections — retain grid/layout/IDs */
+.about,.services,.universities,.programs,.scholarships,.journey,.student-portal,.contact {background:radial-gradient(ellipse at 90% 5%,#17234866,transparent 45%),#090f20;border-color:#263750;color:var(--text);}
+.about,.universities,.scholarships,.contact {background:radial-gradient(ellipse at 5% 10%,#25184760,transparent 45%),#070c19;}
+.section-title,.service-card h3,.journey-step h3,.login-card h3,legend,.form-group label {color:#f4f7ff;}
+.section-title {letter-spacing:-.035em;line-height:1.14;}
+.section-description,.about-content p,.service-card p,.journey-step p,.directory-note,.prototype-note,.login-card>p,.portal-features p {color:var(--muted);}
+.feature-bar {background:linear-gradient(110deg,#101e35,#201b40);border-color:#42627d;color:#f4f7ff;}
+.feature-item p {color:#c4d4ec;}
+.feature-item svg,.ai-feature svg,.portal-features svg {color:#67e8f9;filter:drop-shadow(0 0 6px #67e8f966);}
+.feature-item h3 {font-size:clamp(18px,2vw,26px);}
+/* Glass panels and light tracking */
+.service-card,.scholarships .service-card,.destination-card,.journey-step,.about-image,.ai-preview,.login-card,.consultation-form {
+  --nx-x:50%;--nx-y:0%;
+  background:radial-gradient(440px circle at var(--nx-x) var(--nx-y),#67e8f914,transparent 60%),linear-gradient(145deg,#14233b,#0d1629);
+  border:1px solid #354962;border-radius:16px;box-shadow:0 12px 35px #0003;color:var(--text);
+}
+.service-card.has-student-photo,.destination-card.has-student-photo {border:1px solid #354962;}
+.service-card:hover,.service-card.has-student-photo:hover,.destination-card:hover,.journey-step:hover {background:radial-gradient(400px circle at var(--nx-x) var(--nx-y),#67e8f91f,transparent 65%),linear-gradient(145deg,#172844,#121a32);border-color:#67e8f9;box-shadow:0 0 26px #67e8f924,0 18px 45px #0005;}
+.service-card::before {background:var(--nx-gradient);height:2px;box-shadow:0 0 12px #67e8f9;}
+.destination-card::before,.destination-card::after {border-color:#67e8f920;}
+.destination-card h3 {font-size:clamp(23px,2.2vw,32px);color:#f4f7ff;}
+.destination-card p {color:#c1cfe3;}
+.destination-card .text-link {margin-top:16px;}
+.service-card h3,.journey-step h3 {font-size:clamp(22px,2.1vw,29px);}
+.service-icon,.scholarships .service-icon {background:#101e36;color:#a5f3fc;border:1px solid #3e637e;border-radius:12px;}
+.service-card:hover .service-icon,.scholarships .service-card:hover .service-icon {background:#18314a;border-color:#67e8f9;color:#a5f3fc;box-shadow:0 0 16px #67e8f933;}
+.service-number,.step-number,.service-link,.text-link {color:#a5f3fc;}
+.service-link:hover,.text-link:hover {color:#e4faff;text-decoration:underline;}
+.journey-step {padding:24px;}
+.journey-step::before {background:#67e8f9;box-shadow:0 0 14px #67e8f9;left:20px;}
+.nexora-card-photo,.about-image img.nexora-team-photo {border-color:#42627d;border-radius:11px;box-shadow:0 0 20px #67e8f913;}
+.nexora-card-photo::after {background:linear-gradient(0deg,#07132445,transparent 45%);}
+.about-image::before,.about-image::after {border-color:#67e8f955;}
+/* AI interface and existing forms */
+.ai-section {background:radial-gradient(ellipse at 85% 20%,#30205a,transparent 65%),#080f21;border-color:#42627d;}
+.ai-preview {box-shadow:0 0 40px #a78bfa26;}
+.ai-avatar,.chat-input button {background:var(--nx-gradient);color:#071324;}
+.ai-status {color:#a5f3fc;}
+.assistant-message {background:#192a44;border-left:2px solid #67e8f9;color:#edf6ff;}
+.student-message {background:#33265b;color:#f4f7ff;}
+.chat-input {background:#080f20;border-color:#42627d;}
+.consultation {background:radial-gradient(ellipse at 50% 0,#2c2350,transparent 75%),#090f20;border-color:#42627d;}
+.consultation .section-heading p {color:#c8d6ed;}
+.form-group input,.form-group select,.form-group textarea,.form-group input:focus,.form-group select:focus,.form-group textarea:focus {background:#080f20;color:#edf6ff;border:1px solid #42627d;border-radius:9px;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus {border-color:#67e8f9;box-shadow:0 0 0 3px #67e8f922;}
+input::placeholder,textarea::placeholder {color:#a8b7cc;}
+.form-group input:disabled,.form-group select:disabled,.form-group textarea:disabled {opacity:.8;}
+.footer {background:#050916;border-color:#42627d;}
+.footer-brand h2,.footer-links h4,.footer-brand .footer-slogan {color:#a5f3fc;font-style:normal;}
+.footer-bottom {border-color:#344561;}
+.floating-ai {background:linear-gradient(130deg,#142842,#261c46);border-color:#67e8f9;color:#e4faff;box-shadow:0 0 22px #67e8f948;}
+.floating-ai:hover {background:#23355b;}
+.back-to-top {background:#132039;color:#a5f3fc;border-color:#67e8f9;}
+.back-to-top:hover {background:#a5f3fc;color:#071324;}
+/* Intro video: change only button styling, not dimensions or playback */
+#skip-intro {background:#071324;color:#a5f3fc;border:1px solid #67e8f9;border-radius:9px;box-shadow:0 0 18px #67e8f94a;}
+#skip-intro:hover {background:#a5f3fc;color:#071324;}
+/* Motion effects are opt-in via JS class; content never starts hidden */
+.nx-progress {position:fixed;top:0;left:0;width:100%;height:3px;transform:scaleX(0);transform-origin:left;background:var(--nx-gradient);box-shadow:0 0 12px #67e8f9;z-index:1200;pointer-events:none;}
+@keyframes nx-enter {from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.nx-enter {animation:nx-enter .55s ease-out both;}
+@keyframes nx-halo {0%,100%{box-shadow:0 0 15px #67e8f930}50%{box-shadow:0 0 28px #a78bfa55}}
+.nx-motion .floating-ai {animation:nx-halo 4s ease-in-out infinite;}
+@media(max-width:1100px){.nav-menu {background:#0d172b;border-color:#42627d;}.nav-menu a {border-color:#344561;}}
+@media(max-width:700px){
+ .hero h1 {font-size:clamp(36px,9vw,58px);}
+ #home.hero .hero-overlay,#home.has-hero-photo .hero-overlay {background:linear-gradient(90deg,#040a18e8,#0a1426a8);}
+ .nx-network {opacity:.45;}
+ .consultation-form,.login-card,.ai-preview {padding:24px 18px;}
+ .service-card,.destination-card,.journey-step {padding:22px;}
+ .section-title {font-size:clamp(30px,8vw,44px);}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto;}
+ .nx-enter,.nx-motion .floating-ai,.scroll-indicator svg,.hero-content{animation:none!important;}
+ .nx-network{display:none;}
+ .service-card,.destination-card,.journey-step,.nexora-card-photo img,.btn {transition:none!important;}
+ .service-card:hover,.destination-card:hover,.btn:hover,.has-student-photo:hover .nexora-card-photo img {transform:none!important;}
+}
