@@ -1,4 +1,4 @@
-/* NEXORA V3 — Future Intelligence. Load AFTER style.css. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap');/* NEXORA V3 — Future Intelligence. Load AFTER style.css. */
 :root {
   --navy:#070c19; --navy-light:#111d35; --burgundy:#7c5ce8; --burgundy-dark:#26174d;
   --gold:#67e8f9; --gold-light:#a5f3fc; --gold-dark:#67e8f9;
@@ -127,4 +127,608 @@ input::placeholder,textarea::placeholder {color:#a8b7cc;}
  .nx-network{display:none;}
  .service-card,.destination-card,.journey-step,.nexora-card-photo img,.btn {transition:none!important;}
  .service-card:hover,.destination-card:hover,.btn:hover,.has-student-photo:hover .nexora-card-photo img {transform:none!important;}
+}
+/* Hide Service Numbers */
+.service-number {
+    display: none !important;
+}/* NEXORA Myanmar Typography */
+
+.myanmar-heading {
+    font-family: 'Noto Sans Myanmar', 'Myanmar Text', sans-serif !important;
+    font-size: clamp(24px, 3vw, 38px) !important;
+    font-weight: 600 !important;
+    line-height: 1.9 !important;
+    letter-spacing: 0 !important;
+    word-spacing: 2px;
+    text-transform: none !important;
+    text-align: center;
+    overflow-wrap: normal;
+    margin: 20px auto 30px;
+}
+/* =====================================
+   NEXORA AI — LIVE BUTTON
+===================================== */
+
+:is(a, button):has(> .nx-ai-label) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 16px 26px;
+    border-radius: 100px;
+
+    background: linear-gradient(
+        125deg,
+        #071629,
+        #10233e,
+        #171632
+    ) !important;
+
+    border: 1px solid #76faff !important;
+    color: #ffffff !important;
+
+    cursor: pointer;
+    backdrop-filter: blur(20px);
+
+    animation:
+        nxFloat 4s ease-in-out infinite,
+        nxGlow 3s ease-in-out infinite;
+
+    transition: scale 0.3s ease;
+}
+
+.nx-ai-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+/* LIVE STATUS */
+
+.nx-live-dot {
+    position: relative;
+    display: inline-block;
+
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+
+    background: #00ff99;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 6px #00ff99,
+        0 0 14px #00ff99;
+}
+
+.nx-live-dot::before,
+.nx-live-dot::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid #00ff99;
+    border-radius: 50%;
+
+    animation: nxPulse 2s ease-out infinite;
+}
+
+.nx-live-dot::after {
+    animation-delay: 1s;
+}
+
+/* AI ICON */
+
+:is(a, button):has(> .nx-ai-label) svg {
+    color: #8affff;
+    filter: drop-shadow(0 0 6px #00eaff);
+    animation: nxSparkle 3s ease-in-out infinite;
+}
+
+/* HOVER */
+
+:is(a, button):has(> .nx-ai-label):hover {
+    scale: 1.07;
+    border-color: #ffffff !important;
+}
+
+:is(a, button):has(> .nx-ai-label):active {
+    scale: 0.96;
+}
+
+/* ANIMATIONS */
+
+@keyframes nxPulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(3.2);
+        opacity: 0;
+    }
+}
+
+@keyframes nxFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -7px;
+    }
+}
+
+@keyframes nxGlow {
+    0%, 100% {
+        box-shadow:
+            0 0 12px #00eaff40,
+            0 0 25px #00eaff20;
+    }
+
+    50% {
+        box-shadow:
+            0 0 18px #00eaff80,
+            0 0 35px #00eaff40,
+            0 0 50px #895cff40;
+    }
+}
+
+@keyframes nxSparkle {
+    0%, 100% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(15deg) scale(1.15);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    :is(a, button):has(> .nx-ai-label) {
+        padding: 13px 20px;
+    }
+
+    .nx-ai-label {
+        font-size: 12px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    :is(a, button):has(> .nx-ai-label),
+    :is(a, button):has(> .nx-ai-label) svg,
+    .nx-live-dot::before,
+    .nx-live-dot::after {
+        animation: none;
+    }
+}
+/* ==========================================
+   NEXORA — CAMPUS EXPERIENCE
+   FUTURE INTELLIGENCE DESIGN
+========================================== */
+
+.nx-reel-section {
+    position: relative;
+    padding: 100px 6%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 80% 45%,
+            #10345180,
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 20% 80%,
+            #261a5840,
+            transparent 50%
+        ),
+        #050b16;
+}
+
+/* MAIN CONTAINER */
+
+.nx-reel-container {
+    position: relative;
+    max-width: 1350px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 60px;
+
+    padding: 65px;
+    border-radius: 32px;
+
+    background: linear-gradient(
+        135deg,
+        #101e33aa,
+        #071323bb
+    );
+
+    border: 1px solid #77faff30;
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 20px 80px #00000040,
+        inset 0 0 50px #00eaff05;
+}
+
+/* DIGITAL GRID BACKGROUND */
+
+.nx-reel-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            #67e8f908 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            #67e8f908 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+}
+
+/* LEFT CONTENT */
+
+.nx-reel-content {
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+}
+
+.nx-reel-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: #85faff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.nx-reel-label::before {
+    content: "";
+    width: 45px;
+    height: 2px;
+
+    background: #85faff;
+
+    box-shadow:
+        0 0 12px #00eaff;
+}
+
+/* HEADING */
+
+.nx-reel-content h2 {
+    color: #ffffff;
+    font-size: clamp(40px, 4.5vw, 72px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin: 0 0 30px;
+}
+
+.nx-reel-content h2 span {
+    background: linear-gradient(
+        110deg,
+        #80ffff,
+        #63cfff,
+        #b49aff
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* MYANMAR TYPOGRAPHY */
+
+.nx-reel-content p {
+    font-family:
+        "Noto Sans Myanmar",
+        "Myanmar Text",
+        sans-serif;
+
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 2.2;
+    letter-spacing: normal;
+
+    color: #c3d1e5;
+    margin: 0 0 20px;
+
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+/* DISCOVER BUTTON */
+
+.nx-reel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    margin-top: 20px;
+    padding: 17px 28px;
+
+    border-radius: 50px;
+    border: 1px solid #ffffff40;
+
+    background: linear-gradient(
+        110deg,
+        #85ffff,
+        #85caff,
+        #b8a0ff
+    );
+
+    color: #061426;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.nx-reel-button:hover {
+    transform: translateY(-5px);
+    color: #061426;
+
+    box-shadow:
+        0 0 25px #00eaff50,
+        0 0 50px #895cff30;
+}
+
+.nx-reel-button span {
+    font-size: 22px;
+    transition: transform .3s ease;
+}
+
+.nx-reel-button:hover span {
+    transform: translateX(6px);
+}
+
+.nx-reel-button:focus-visible {
+    outline: 3px solid #85ffff;
+    outline-offset: 6px;
+}
+
+/* VIDEO AREA */
+
+.nx-reel-visual {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0;
+    isolation: isolate;
+}
+
+/* AI AMBIENT LIGHT */
+
+.nx-reel-visual::before {
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        #00eaff40,
+        #765bff30,
+        transparent 70%
+    );
+
+    filter: blur(35px);
+
+    animation:
+        nxReelLight 5s ease-in-out infinite;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ORBIT EFFECT */
+
+.nx-reel-visual::after {
+    content: "";
+    position: absolute;
+
+    width: 105%;
+    aspect-ratio: 1;
+
+    border: 1px dashed #7eefff25;
+    border-radius: 50%;
+
+    animation:
+        nxReelOrbit 35s linear infinite;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* FACEBOOK VIDEO FRAME */
+
+.nx-reel-frame {
+    position: relative;
+
+    width: min(100%, 340px);
+    aspect-ratio: 267 / 476;
+
+    overflow: hidden;
+    border-radius: 25px;
+
+    background: #071324;
+
+    border: 1px solid #83faff80;
+
+    box-shadow:
+        0 0 20px #00eaff25,
+        0 0 60px #00eaff15,
+        0 25px 60px #00000070;
+
+    transition: box-shadow .4s ease;
+}
+
+.nx-reel-frame:hover {
+    box-shadow:
+        0 0 35px #00eaff50,
+        0 0 70px #895cff30,
+        0 25px 60px #00000070;
+}
+
+.nx-reel-frame iframe {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: inherit;
+}
+
+/* ANIMATIONS */
+
+@keyframes nxReelLight {
+
+    0%, 100% {
+        opacity: .6;
+        transform: scale(.95);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+
+}
+
+@keyframes nxReelOrbit {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .nx-reel-container {
+        padding: 45px 35px;
+        gap: 35px;
+    }
+
+    .nx-reel-content h2 {
+        font-size: 45px;
+    }
+
+    .nx-reel-content p {
+        font-size: 16px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .nx-reel-section {
+        padding: 60px 5%;
+    }
+
+    .nx-reel-container {
+        grid-template-columns: 1fr;
+        padding: 40px 25px;
+        gap: 45px;
+        border-radius: 24px;
+    }
+
+    .nx-reel-content {
+        text-align: center;
+    }
+
+    .nx-reel-label {
+        justify-content: center;
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .nx-reel-content h2 {
+        font-size: clamp(30px, 8vw, 40px);
+        letter-spacing: -1px;
+    }
+
+    .nx-reel-content p {
+        font-size: 15px;
+        line-height: 2.1;
+    }
+
+    .nx-reel-button {
+        font-size: 13px;
+        padding: 15px 20px;
+        gap: 12px;
+    }
+
+    .nx-reel-frame {
+        width: min(100%, 310px);
+        border-radius: 20px;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nx-reel-visual::before,
+    .nx-reel-visual::after {
+        animation: none;
+    }
+
+    .nx-reel-button,
+    .nx-reel-button span {
+        transition: none;
+    }
+
 }
