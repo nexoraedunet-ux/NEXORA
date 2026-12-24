@@ -4,10 +4,10 @@
   const normalize = t=>t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const routes = {
     'campus life':['campus.html','Explore Campus Life'],
-    'university information':['university.html','Explore TRU'],
+   'history of thonburi university':['university.html','Explore History'],
     'academic programs':['programs.html','Explore Programs'],
     'scholarship opportunities':['scholarships.html','Find Scholarships'],
-    'application management':['admissions.html#prepare','Prepare Application'],
+   'application management':['admissions.html','Explore Admissions'],
     'university history':['history.html','Discover History'],
     'faculties programs':['programs.html','Explore Programs'],
     'admissions':['admissions.html','Get Admission Guidance'],

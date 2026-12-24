@@ -82,3 +82,27 @@ summary:focus-visible{outline-offset:-4px}
 @media(max-width:580px){select{width:100%}}
 
 .article-layout > .article:only-child{grid-column:1/-1;max-width:880px;width:100%;margin:auto}body{overflow-wrap:anywhere}
+/* NEXORA INDIVIDUAL SERVICE PAGES */
+
+.topic-nav a:not([aria-current="page"]) {
+    display: none;
+}
+
+.topic-nav:not(:has([aria-current="page"])) {
+    display: none;
+}
+
+.topic-nav {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 25px;
+}
+
+.topic-nav a[aria-current="page"] {
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #8df5ee;
+    background: rgba(118, 239, 255, 0.08);
+    border: 1px solid rgba(118, 239, 255, 0.4);
+}

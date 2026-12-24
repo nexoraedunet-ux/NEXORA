@@ -1,16 +1,118 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Admission Requirements | NEXORA</title>
-<link rel="icon" href="../assets/images/logo.jpg">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Application Management · NEXORA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 82% 4%,#112d48,transparent 46%),#060d1c;color:#f1f6ff;font:16px/1.6 system-ui,sans-serif;min-height:100vh}
+header{background:#071121;border-bottom:1px solid #26394e}
+.wrap,main{width:min(900px,91%);margin:auto}
+.wrap,.brand,nav{display:flex;align-items:center;gap:14px}
+.wrap{justify-content:space-between;flex-wrap:wrap}
+.wrap{padding:18px 0}
+.brand{font-size:21px;letter-spacing:.16em;font-weight:750;color:white;gap:10px}
+img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+a{color:#92f1f1;text-decoration:none;font-weight:600;font-size:14px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #7affee;outline-offset:3px}
+main{padding:44px 0}
+small{color:#8cebea;letter-spacing:.15em;font-size:11px;font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(29px,4.6vw,46px);line-height:1.17;letter-spacing:-.035em;margin:12px 0}
+h1 span,b{color:#8df5ee}
+p{color:#c7d6e8}
+:lang(my){line-height:2;font-family:"Myanmar Text","Noto Sans Myanmar",sans-serif}
+p{margin:10px 0}
 
+nav{flex-wrap:wrap;gap:10px;margin:24px 0}
+nav a{padding:10px 16px;border:1px solid #385476;background:#11213a;border-radius:40px}
+nav a:hover{border-color:#8df5ee;text-decoration:none}
+section{scroll-margin-top:14px;padding:clamp(18px,4vw,38px);border:1px solid #2e4762;border-radius:20px;margin:18px 0;background:linear-gradient(115deg,#10253d,#091427 80%)}
+section:target{border-color:#72d9da}
+h2{font-size:clamp(22px,3vw,30px);margin:4px 0 15px;line-height:1.35}
+h3{margin:22px 0 6px;font-size:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+h3 b{font-size:16px}
+.note{border-left:3px solid #f3c37a;padding-left:16px;margin-top:22px;color:#f2dabb}
+.translation{padding-top:16px;margin-top:18px;border-top:1px solid #2b435e;line-height:1.85}
+footer{font-size:14px;color:#a9bed5}
+@media(max-width:600px){main{padding:24px 0}.brand{font-size:16px}img{width:32px;height:32px}nav{gap:6px}nav a{font-size:13px;padding:10px 12px}body{font-size:15px}.wrap{gap:6px}}
 
-<link rel="stylesheet" href="style.css"></head>
-<body><header><div class="header-inner"><a class="brand" href="../index.html#home"><img src="../assets/images/logo.jpg" alt="" id="brand-logo"><div><strong>NEXORA</strong><small>NEXT GENERATION · FUTURE OPPORTUNITIES</small></div></a><a class="back" href="../index.html#services">← Our Services</a></div></header>
-<main><nav aria-label="NEXORA" class="topic-nav"><a href="university.html">University</a><a href="programs.html">Programs</a><a href="scholarships.html">Scholarships</a><a href="admissions.html" aria-current="page">Admissions</a><a href="contact.html">Contact</a></nav>
-<section class="hero"><p class="eyebrow">Thonburi University · TRU</p><h1>Admission Requirements</h1><p class="thai" lang="th">การรับสมัครนักศึกษา</p><p lang="my">ကျောင်းဝင်ခွင့် လမ်းညွှန်</p></section>
-<div class="article-layout"><article class="article"><section class="panel"><h2>Entry pathways</h2><p lang="my">TRU ၏ Admissions ဖော်ပြချက်များတွင် ထိုင်းအထက်တန်း (ม.6) နှင့် အသက်မွေးဝမ်းကျောင်းလက်မှတ် (ปวช.) အတွက် ဘွဲ့ကြိုလမ်းကြောင်း၊ သတ်မှတ်အရည်အချင်းပြည့်မီသော ปวส. ကျောင်းသားများအတွက် ဘာသာရပ်လွှဲပြောင်း သင်ယူနိုင်မည့် လမ်းကြောင်းများ ပါဝင်သည်။</p><p lang="my">မြန်မာကျောင်းသားများအတွက် သတ်မှတ်ချက်ကို သက်ဆိုင်ရာ Faculty နှင့် တက္ကသိုလ်ထံ အတည်ပြုရန် လိုသည်။</p></section><section class="panel" id="prepare"><h2>Application preparation checklist</h2><p lang="my">အောက်ပါစာရင်းသည် NEXORA မှ ပြင်ဆင်ပေးထားသော ကိုယ်တိုင်စစ်ဆေးရန် လမ်းညွှန်သာဖြစ်သည်။ တရားဝင် ဝင်ခွင့်အတည်ပြုချက် မဟုတ်ပါ။</p><ul class="checklist"><li><input type="checkbox" id="step-0"><label lang="my" for="step-0">မိမိလျှောက်ထားမည့် ဘာသာရပ်နှင့် ဝင်ခွင့်ဖွင့်ထားသည့် ပညာသင်နှစ်ကို ရွေးပါ။</label></li><li><input type="checkbox" id="step-1"><label lang="my" for="step-1">ပညာအရည်အချင်းတန်းတူ သတ်မှတ်ချက်၊ ဘာသာစကားနှင့် လိုအပ်သော စာရွက်စာတမ်းများကို TRU တွင် အတည်ပြုပါ။</label></li><li><input type="checkbox" id="step-2"><label lang="my" for="step-2">ကျောင်းလခ၊ ပညာသင်ဆုနှင့် အပိုကုန်ကျစရိတ်များကို စစ်ဆေးပါ။</label></li><li><input type="checkbox" id="step-3"><label lang="my" for="step-3">မိမိ၏ ယခင်ပညာရေး အချက်အလက်နှင့် ဆက်သွယ်နိုင်မည့် အချက်အလက်များကို ပြင်ဆင်ပါ။</label></li><li><input type="checkbox" id="step-4"><label lang="my" for="step-4">တက္ကသိုလ်၏ တရားဝင် လျှောက်လွှာစနစ်မှတစ်ဆင့် လျှောက်ထားရန် လမ်းညွှန်ချက်အတိုင်း ဆောင်ရွက်ပါ။</label></li></ul><output id="progress" aria-live="polite"></output><script src="checklist.js" defer></script></section><section class="panel" id="apply"><h2>Application guide</h2><p lang="my">လျှောက်လွှာအတွက် ပညာသင်နှစ်၊ ဘာသာရပ်နဲ့ ပညာရေးနောက်ခံ အချက်အလက်တွေကို ကြိုပြင်ထားပါ။ ဒီစာမျက်နှာမှာ စစ်ဆေးစာရင်းသာ အသုံးပြုနိုင်ပြီး ကျောင်းလျှောက်လွှာ ပေးပို့လို့ မရသေးပါ။</p></section></article><aside class="side">
+#myanmar{overflow-wrap:anywhere}
+#myanmar h3{margin-top:28px;border-top:1px solid #29445c;padding-top:18px}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.paths a,.estimate{border:1px solid #306072;background:#102b40;border-radius:14px;padding:16px}
+.paths span{display:block;font-size:14px;color:#dfecfa;margin-top:8px;font-weight:400}
+.estimate{padding:10px;margin:16px 0}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+th,td{text-align:right;padding:10px 4px;border-top:1px solid #315069}
+caption,th:first-child{text-align:left}
+caption{padding:5px 4px 13px}
+td{color:#8df5ee;font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.paths{grid-template-columns:1fr}table{font-size:13px}.estimate{padding:5px}th,td{padding:9px 2px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../index.html#home"><img src="../assets/images/logo.jpg" alt="" onerror="this.hidden=true">NEXORA</a><a href="../index.html#services">← Our Services</a></div></header>
+<main id="prepare">
+<small>Thonburi University · Undergraduate</small>
+<h1>Admission <span>Requirements</span></h1>
+<p lang="my">ထွန်ဘူရီတက္ကသိုလ်မှာ ဘွဲ့ကြိုတက်ချင်ရင် ကိုယ်ဘယ်နိုင်ငံမှာ ပညာသင်ခဲ့လဲ၊ ဘယ်အဆင့်အထိ ပြီးမြောက်ထားလဲဆိုတာကနေ စပြီး လေ့လာကြည့်ပါ။</p>
+<nav id="apply" aria-label="Applicant guides"><a href="#myanmar">Myanmar</a><a href="#thai">Thailand</a><a href="#international">International</a></nav>
+<section id="myanmar">
+<small>01 · Myanmar Students</small>
+<h2 lang="my">မြန်မာကျောင်းသားများအတွက် ဝင်ခွင့်လမ်းညွှန်</h2>
+<p lang="my">ဘန်ကောက်မြို့က ထွန်ဘူရီတက္ကသိုလ်မှာ ဘွဲ့ကြိုသင်ယူရင်း အလုပ်သင်ဆင်းဖို့ စိတ်ဝင်စားရင် ကိုယ်အောင်မြင်ထားတဲ့ အတန်းအလိုက် အောက်က လမ်းကြောင်းနှစ်ခုကို နှိုင်းယှဉ်ကြည့်နိုင်ပါတယ်။ ဒီအချက်အလက်တွေက သင်တန်းစီစဉ်သူရဲ့ အစီအစဉ်အတွက် ဖြစ်ပါတယ်။</p>
+<div class="paths"><a href="#foundation">Foundation · ၆ လ <span lang="my">စနစ်ဟောင်း ၉၊ ၁၀ တန်း သို့မဟုတ် စနစ်သစ် Grade 11</span></a><a href="#pathway">Pathway · ၃ လ <span lang="my">စနစ်သစ် Grade 12 သို့မဟုတ် ဘွဲ့ရ</span></a></div>
+<p lang="my"><b>GED အောင်ထားရင်</b> ကိုယ့်ရဲ့ အောင်လက်မှတ်နဲ့ အမှတ်စာရင်းကို ပြပြီး ဘယ်လမ်းကြောင်းကနေ လျှောက်နိုင်မလဲဆိုတာ သင်တန်းမအပ်မီ အတည်ပြုပါ။</p>
+<h3 id="foundation">University Foundation Program <b>6 months · 39,500 THB</b></h3>
+<p lang="my">စနစ်ဟောင်း ၉ တန်း၊ ၁၀ တန်း သို့မဟုတ် စနစ်သစ် Grade 11 အောင်ထားသူတွေအတွက် ဖော်ပြထားတဲ့ ခြောက်လသင်တန်းပါ။ စီးပွားရေးစီမံခန့်ခွဲမှု၊ ကွန်ပျူတာ၊ ထိုင်းစာ၊ အင်္ဂလိပ်စာ၊ သင်္ချာ၊ ရူပဗေဒ၊ ဓာတုဗေဒနဲ့ ဇီဝဗေဒတို့ကို သင်ယူရပါမယ်။</p>
+<p lang="my">သင်တန်းကြေး စုစုပေါင်း <b>ဘတ် ၃၉,၅၀၀</b> ပါ။ အပ်နှံချိန်မှာ ဘတ် ၁၀,၀၀၀၊ သင်တန်းစတဲ့နေ့မှာ ဘတ် ၁၀,၀၀၀ ပေးသွင်းပြီး ကျန်ဘတ် ၁၉,၅၀၀ ကို နောက်နှစ်လအတွင်း ခွဲသွင်းနိုင်တယ်လို့ ဖော်ပြထားပါတယ်။</p>
+<h3 id="pathway">University Pathway Program <b>3 months · 29,500 THB</b></h3>
+<p lang="my">စနစ်သစ် Grade 12 အောင်ထားသူတွေ ဒါမှမဟုတ် ဘွဲ့တစ်ခုခု ရရှိထားသူတွေအတွက် ဖော်ပြထားတဲ့ သုံးလသင်တန်းပါ။ စီးပွားရေးစီမံခန့်ခွဲမှု၊ အခြေခံကွန်ပျူတာ၊ ထိုင်းစာ၊ အင်္ဂလိပ်စာနဲ့ ဇီဝသိပ္ပံတို့ကို သင်ယူရပါမယ်။</p>
+<p lang="my">သင်တန်းကြေး စုစုပေါင်း <b>ဘတ် ၂၉,၅၀၀</b> ပါ။ အပ်နှံချိန်နဲ့ သင်တန်းစတဲ့နေ့မှာ ဘတ် ၁၀,၀၀၀ စီ ပေးသွင်းပြီး ကျန်ဘတ် ၉,၅၀၀ ကို ခွဲသွင်းနိုင်တယ်လို့ ဖော်ပြထားပါတယ်။</p>
+<p lang="my">သင်တန်းနှစ်မျိုးလုံးကို ရန်ကုန်မှာ လူကိုယ်တိုင် တက်ရောက်နိုင်ပြီး ထိုင်းနိုင်ငံရောက်နေသူတွေအတွက် အွန်လိုင်းသင်တန်းလည်း ရှိတယ်လို့ ဆိုပါတယ်။</p>
 
-<section class="panel"><h2>Need clarification?</h2><a class="action" href="contact.html">Contact the university →</a></section>
-</aside></div>
-<footer><p lang="my">NEXORA သည် ဘွဲ့ယူစီမံကိန်းတစ်ခုဖြစ်ပြီး ထွန်ဘူရီတက္ကသိုလ်၏ တရားဝင်ကိုယ်စားလှယ် မဟုတ်ပါ။ ဝင်ခွင့်၊ ကျောင်းလခနှင့် ပညာသင်ဆုတို့ကို တက္ကသိုလ်ထံ ပြန်လည်အတည်ပြုပါ။</p><a href="../index.html#services">← NEXORA Services</a></footer></main>
-<script>const logo=document.getElementById("brand-logo");if(logo.complete&&!logo.naturalWidth)logo.hidden=true;logo.addEventListener("error",()=>logo.hidden=true);</script></body></html>
+<p lang="my">ထိုင်းနိုင်ငံမှာ ရောက်နေသူတွေက ဗီဒီယိုသင်ခန်းစာတွေကို ကိုယ်အားတဲ့အချိန်မှာ လေ့လာနိုင်ပါတယ်။ သင်တန်းစတက်ချိန်ကစပြီး ထိုင်းနိုင်ငံသို့ သွားရောက်ဖို့နဲ့ တက္ကသိုလ်မှာ ဆက်တက်ဖို့ လိုအပ်တဲ့ ပြင်ဆင်မှုတွေကို သင်တန်းစီစဉ်သူက ကူညီပေးတယ်လို့ ဖော်ပြထားပါတယ်။</p>
+<h3 lang="my" id="fees">ပထမစာသင်နှစ်ဝက်အထိ ဘယ်လောက်ကုန်ကျမလဲ။</h3>
+<p lang="my">အကြိုသင်တန်းကြေးအပြင် ကျောင်းဝင်ကြေး၊ ပညာရေးအခွန်၊ ကျောင်းခေါ်စာနဲ့ ဝန်ဆောင်ခအတွက် စုစုပေါင်း <b>ဘတ် ၄၃,၅၀၀</b> သတ်မှတ်ထားပါတယ်။ စီစဉ်သူရဲ့ ဖော်ပြချက်အရ ဒီငွေက လေးနှစ်စာအတွက် တစ်ကြိမ်ပေးသွင်းရတဲ့ငွေပါ။ “ဘတ်ရိုက်ထားသူ” အဖြစ် သက်သာခွင့်ရရင် <b>ဘတ် ၃၈,၅၀၀</b> ကျသင့်ပါတယ်။ ကိုယ့်မှာရှိတဲ့ အထောက်အထားနဲ့ သက်သာခွင့်ရမရ ငွေမသွင်းမီ စစ်ဆေးပါ။</p>
+<p lang="my">တက္ကသိုလ်မှာ စတင်တက်ရောက်ချိန်မှာ ပထမစာသင်နှစ်ဝက်အတွက် ကျောင်းလခ <b>ဘတ် ၃၄,၀၀၀</b> ပေးရပါမယ်။ အောက်က စုစုပေါင်းငွေမှာ ကိုယ်ရွေးထားတဲ့ အကြိုသင်တန်းတစ်ခု၊ တစ်ကြိမ်ပေးရတဲ့ ဝင်ကြေးနဲ့ ဝန်ဆောင်ခအစုအပြင် ပထမစာသင်နှစ်ဝက်ကျောင်းလခလည်း ပါဝင်ပါတယ်။</p>
+<div class="estimate"><table lang="my"><caption>ပထမစာသင်နှစ်ဝက်အထိ ခန့်မှန်းငွေ (ဘတ်)</caption>
+<thead><tr><th scope="col">သင်တန်း</th><th scope="col">ပုံမှန်</th><th scope="col">သက်သာခွင့်ရလျှင်</th></tr></thead>
+<tbody><tr><th scope="row">Foundation</th><td>117,000</td><td>112,000</td></tr>
+<tr><th scope="row">Pathway</th><td>107,000</td><td>102,000</td></tr></tbody></table></div>
+<p lang="my">ဒီတွက်ချက်မှုမှာ ခရီးစရိတ်၊ နေထိုင်စားသောက်စရိတ်၊ သီးခြားပေးရနိုင်တဲ့ ဗီဇာနဲ့ အာမခံကြေး၊ နောက်စာသင်နှစ်ဝက်တွေရဲ့ ကျောင်းလခတွေ မပါဝင်သေးပါ။ အဆောင်ခကို တစ်လ ဘတ် ၅၀၀ ကျော်ဝန်းကျင်လို့ စီစဉ်သူက ဖော်ပြထားပါတယ်။ အခန်းလွတ်ရှိမရှိနဲ့ ရေဖိုး၊ မီးဖိုး ပါမပါ ကြိုမေးပါ။</p>
+<h3 lang="my">ဘွဲ့ကြိုသင်တန်းနဲ့ အလုပ်သင်အစီအစဉ်</h3>
+<p lang="my">အစီအစဉ်အရ ဘွဲ့ကြိုသင်တန်းက ၃ နှစ်ခွဲကနေ ၄ နှစ်အထိ ကြာနိုင်ပါတယ်။ တစ်နှစ်မှာ စာသင်နှစ်ဝက် နှစ်ခုရှိပြီး လက်ရှိဖော်ပြထားတဲ့ နှုန်းအရ တစ်နှစ်စာ ကျောင်းလခက <b>ဘတ် ၆၈,၀၀၀</b> ပါ။ စာသင်နှစ်ဝက်မပြီးမီ အရစ်ကျပေးသွင်းနိုင်တယ်လို့ ဖော်ပြထားပါတယ်။</p>
+<p lang="my">ထိုင်းနဲ့ အင်္ဂလိပ်ဘာသာကို တစ်ဝက်စီ အသုံးပြုသင်ကြားတဲ့ အစီအစဉ်အတွက် ပထမစာသင်နှစ်ဝက် လေးလခန့်မှာ ထိုင်းစကားနဲ့ လုပ်ငန်းခွင်သုံး ရုံးလုပ်ငန်းကျွမ်းကျင်မှုတွေကို လေ့ကျင့်ရပါမယ်။ ဘွဲ့လက်မှတ်ကို ဘယ်ဘာသာနဲ့ ထုတ်ပေးမလဲ၊ နောက်ထပ်ပညာသင်မယ့်နေရာက လက်ခံမလားဆိုတာ သက်ဆိုင်ရာအဖွဲ့အစည်းနဲ့ စစ်ဆေးပါ။</p>
+<p lang="my">ပထမနှစ် ဒုတိယစာသင်နှစ်ဝက်ကစပြီး တစ်ပတ်တစ်ရက် ကျောင်းတက်ရင်း အလုပ်သင်ဆင်းနိုင်ဖို့ စီစဉ်ထားပါတယ်။ မိမိရဲ့မေဂျာအတွက် အတန်းချိန်နဲ့ အလုပ်သင်ထောက်ခံစာ (Internship Letter) ထုတ်ပေးမယ့် အချိန်ကို တက္ကသိုလ်ထံ အတည်ပြုပါ။</p>
+<h3 lang="my">အလုပ်သင်နေရာ ဘယ်လိုရှာနိုင်မလဲ။</h3>
+<p lang="my">တက္ကသိုလ်နဲ့ သဘောတူညီထားတဲ့ လုပ်ငန်းတွေရဲ့ ကျောင်းတွင်းအင်တာဗျူးတွေကို ဝင်ဖြေနိုင်ပါတယ်။ စီနီယာတွေဆီကတစ်ဆင့် လစ်လပ်နေရာတွေကို စုံစမ်းနိုင်သလို ကိုယ်စိတ်ဝင်စားတဲ့ လုပ်ငန်းကိုလည်း အလုပ်သင်ထောက်ခံစာနဲ့ တိုက်ရိုက်လျှောက်နိုင်ပါတယ်။ ရုံးလုပ်ငန်း၊ ဟိုတယ်နဲ့ စားသောက်ဆိုင်စတဲ့ နယ်ပယ်တွေမှာ ကိုယ့်မေဂျာနဲ့ ကိုက်ညီပြီး လုပ်ကိုင်ခွင့်ရှိတဲ့ အလုပ်အမျိုးအစားကို ရွေးချယ်ပါ။</p>
+<p lang="my">စီစဉ်သူက လစာရ အလုပ်သင်နေရာတွေအတွက် လစဉ်ဝင်ငွေ ဘတ် ၁၂,၀၀၀ မှစတင်နိုင်တယ်လို့ ဖော်ပြထားပါတယ်။ အလုပ်ရရှိမှု၊ လစာ၊ နေစရာနဲ့ စားစရိတ်၊ အချိန်ပိုကြေး၊ ဆုကြေးနဲ့ လစာတိုးနှုန်းက အလုပ်ရှင်ရဲ့ ကမ်းလှမ်းချက်ပေါ် မူတည်ပါတယ်။ အလုပ်သင်ဝင်ငွေကို ကြိုတင်ထည့်မတွက်ဘဲ ကျောင်းလခအတွက် စီစဉ်ထားပါ။</p>
+<h3 lang="my">ဗီဇာနဲ့ အလုပ်လုပ်ခွင့်</h3>
+<p class="note" lang="my">ကျောင်းသားဗီဇာ ဒါမှမဟုတ် အလုပ်သင်ထောက်ခံစာတစ်ခုတည်းနဲ့ လစာရအလုပ်ကို စလုပ်နိုင်တယ်လို့ မယူဆပါနဲ့။ အလုပ်မစမီ မိမိရဲ့ အလုပ်သင်အမျိုးအစားအတွက် သင့်တော်တဲ့ ဗီဇာနဲ့ အလုပ်လုပ်ခွင့်ကို ထိုင်းသံရုံးနဲ့ သက်ဆိုင်ရာ အလုပ်သမားအာဏာပိုင်ထံ အတည်ပြုပါ။</p>
+<p lang="my">ED Plus ကိုင်ဆောင်သူတွေဟာ ဘွဲ့ရပြီးနောက် အလုပ်ရှာဖို့ ထိုင်းနိုင်ငံမှာ တစ်နှစ်ဆက်လက်နေထိုင်ခွင့် သက်တမ်းတိုးလျှောက်နိုင်ပါတယ်။ အလိုအလျောက် ဗီဇာကင်းလွတ်ခွင့် ရတာမျိုး မဟုတ်ပါ။ ခရီးမထွက်မီ PV သို့မဟုတ် PE နိုင်ငံကူးလက်မှတ် အသုံးပြုနိုင်မှု၊ ပြန်လည်ဝင်ရောက်ခွင့်နဲ့ လိုအပ်တဲ့စာရွက်စာတမ်းတွေကို စစ်ဆေးပါ။</p>
+<h3 lang="my">သင်တန်းစုံစမ်းရန်</h3>
+<p lang="my">ရန်ကုန်သင်တန်းလိပ်စာ — အမှတ် ၁၄၇/A၊ မင်္ဂလာလမ်း၊ အမှတ် (၁၃) ရပ်ကွက်၊ တောင်ဥက္ကလာပမြို့နယ်၊ ရန်ကုန်မြို့။</p>
+<p>Viber · <b>+66 83 879 4327</b> / <b>+95 9 761 313 671</b><br>Thailand · <b>083 879 4327</b></p>
+<p lang="my">ဒီနံပါတ်တွေက သင်တန်းစီစဉ်သူရဲ့ စုံစမ်းရန်နံပါတ်တွေပါ။ ဝင်ခွင့်၊ ကျောင်းလခနဲ့ အကြိုသင်တန်း အသိအမှတ်ပြုမှုကို ထွန်ဘူရီတက္ကသိုလ်ထံ သီးခြားအတည်ပြုပါ။</p>
+<a href="#prepare">↑ Back to admission guides</a>
+</section>
+<section id="thai">
+<small>02 · Thai Students</small>
+<h2 lang="my">ထိုင်းကျောင်းသားများအတွက်</h2>
+<p lang="my">ထွန်ဘူရီတက္ကသိုလ်ရဲ့ ဝင်ခွင့်ကြေညာချက်အရ ထိုင်းအထက်တန်း (ม.6)၊ အသက်မွေးဝမ်းကျောင်းပညာ (ปวช.) ဒါမှမဟုတ် ကျောင်းပြင်ပ အထက်တန်းပညာရေး (กศน.) ပြီးမြောက်ထားရင် ဘွဲ့ကြိုတက်ဖို့ လျှောက်နိုင်ပါတယ်။ အဆင့်မြင့် အသက်မွေးဝမ်းကျောင်း ဒီပလိုမာ (ปวส.) ရရှိထားရင် ယခင်သင်ယူခဲ့တဲ့ ဘာသာရပ်တွေကို လွှဲပြောင်းအသိအမှတ်ပြုပေးဖို့ တောင်းဆိုနိုင်ပါတယ်။</p>
+<p lang="my">လျှောက်ထားဖို့ <b>အမှတ်စာရင်း၊ ထိုင်းနိုင်ငံသားမှတ်ပုံတင်၊ အိမ်ထောင်စုစာရင်းနဲ့ ဓာတ်ပုံ</b> ပြင်ဆင်ထားပါ။ မိတ္တူဘယ်နှစောင်လိုမလဲ၊ ဓာတ်ပုံအရွယ်အစား ဘယ်လောက်လဲဆိုတာ လျှောက်မယ့်ဝင်ခွင့်ကာလအတွက် ပြန်စစ်ပါ။</p>
+<p lang="my">မေဂျာအလိုက် လက်ရှိကျောင်းလခကို အတည်မပြုရသေးပါ။ ပထမအကြိမ် ပေးသွင်းရမယ့်ငွေနဲ့ တစ်စာသင်နှစ်ဝက်စာ စုစုပေါင်းကုန်ကျစရိတ်ကို ခွဲမေးပါ။ ဘာသာရပ်လွှဲပြောင်းမယ်ဆိုရင် အသိအမှတ်ပြုမယ့် ဘာသာရပ်တွေကို သိပြီးမှ ကျန်သင်တန်းကာလနဲ့ ကုန်ကျစရိတ်ကို တွက်ချက်နိုင်ပါမယ်။</p>
+<p class="translation" lang="th">ผู้จบ ม.6 ปวช. หรือ กศน. ระดับมัธยมศึกษาตอนปลาย สามารถสมัครเรียนระดับปริญญาตรีได้ ส่วนผู้จบ ปวส. สามารถขอเทียบโอนรายวิชาตามเงื่อนไขของหลักสูตรได้ เตรียมใบเกรด บัตรประชาชน ทะเบียนบ้าน และรูปถ่าย และสอบถามมหาวิทยาลัยเกี่ยวกับค่าใช้จ่ายแรกเข้าและค่าเล่าเรียนต่อภาคการศึกษาของสาขาที่เลือก</p>
+</section>
+<section id="international">
+<small>03 · International Students</small>
+<h2 lang="my">အခြားနိုင်ငံမှ ကျောင်းသားများအတွက်</h2>
+<p lang="my">အခြားနိုင်ငံမှာ ပညာသင်ခဲ့ရင် မိမိရဲ့ နိုင်ငံသားဖြစ်မှု၊ ပညာသင်ခဲ့တဲ့နိုင်ငံ၊ အမြင့်ဆုံး ပညာအရည်အချင်းနဲ့ တက်ချင်တဲ့မေဂျာကို ဖော်ပြပြီး တက္ကသိုလ်ထံ ဆွေးနွေးပါ။ အောင်လက်မှတ်နဲ့ အမှတ်စာရင်းကို ကြိုပြင်ထားရင် မိမိရဲ့ အရည်အချင်းနဲ့ တိုက်ရိုက်လျှောက်နိုင်မလားဆိုတာ မေးမြန်းဖို့ ပိုလွယ်ပါတယ်။</p>
+<p lang="my">လက်မှတ်တွေကို ဘာသာပြန်ပြီး အတည်ပြုဖို့ လိုသလား၊ ပညာအရည်အချင်း တန်းတူညီမျှကြောင်း အထောက်အထားနဲ့ ထိုင်းစာ ဒါမှမဟုတ် အင်္ဂလိပ်စာ စာမေးပွဲရလဒ် တင်ပြရမလားဆိုတာ မေးမြန်းပါ။ နိုင်ငံတိုင်းအတွက် တူညီတဲ့ သတ်မှတ်ချက်ကို အတည်မပြုရသေးပါ။</p>
+<p lang="my">ကျောင်းလခအတိအကျ သိနိုင်ဖို့ ရွေးချယ်ထားတဲ့မေဂျာနဲ့ စတင်တက်ရောက်မယ့် စာသင်နှစ်ဝက်ကို ဖော်ပြပြီး ကုန်ကျစရိတ် အသေးစိတ် တောင်းယူပါ။ စာရွက်စာတမ်း ဘာသာပြန်ခနဲ့ အတည်ပြုခတွေ လိုအပ်ရင် သီးခြားထည့်တွက်ပါ။</p>
+<p class="translation" lang="en">Tell TRU where you studied, your nationality, your highest qualification and your preferred program. Have your certificate and transcript ready for review. Ask whether direct entry is possible and whether you need certified translations, proof of equivalency or language test results. Request a fee breakdown for your program and intake before paying.</p>
+</section>
+<footer><p lang="my">NEXORA က ဝင်ခွင့်ဆိုင်ရာ လမ်းညွှန်ချက်တွေကို စုစည်းဖော်ပြထားပါတယ်။ ကျောင်းဝင်ခွင့်ကို ထွန်ဘူရီတက္ကသိုလ်က ဆုံးဖြတ်ပါတယ်။</p><a href="../index.html#services">← Back to Our Services</a></footer>
+</main></body></html>
