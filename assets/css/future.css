@@ -1320,3 +1320,116 @@ input::placeholder,textarea::placeholder {color:#a8b7cc;}
     }
 
 }
+/* NEXORA FUTURE SERVICE BUTTONS */
+
+#services .service-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+
+    width: fit-content;
+    max-width: 100%;
+    box-sizing: border-box;
+
+    padding: 10px 12px 10px 22px;
+
+    border: 1px solid rgba(118, 239, 255, 0.45);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(118, 239, 255, 0.14),
+        rgba(100, 130, 255, 0.09)
+    );
+
+    backdrop-filter: blur(15px);
+
+    color: #a5f7ff !important;
+    font-size: 13px !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 15px rgba(118, 239, 255, 0.08),
+        inset 0 0 12px rgba(118, 239, 255, 0.05);
+
+    transition: all 0.35s ease;
+}
+
+/* CIRCLE ARROW */
+
+#services .service-link svg,
+#services .service-link i {
+    width: 38px !important;
+    height: 38px !important;
+
+    padding: 9px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: rgba(118, 239, 255, 0.15);
+    border: 1px solid rgba(118, 239, 255, 0.4);
+
+    color: #9ffaff;
+
+    transition: all 0.35s ease;
+}
+
+/* HOVER EFFECT */
+
+#services .service-link:hover,
+#services .service-link:focus-visible {
+    transform: translateY(-3px);
+
+    border-color: #76efff;
+
+    background: linear-gradient(
+        135deg,
+        rgba(118, 239, 255, 0.25),
+        rgba(123, 133, 255, 0.20)
+    );
+
+    box-shadow:
+        0 0 20px rgba(118, 239, 255, 0.25),
+        0 0 40px rgba(118, 239, 255, 0.10);
+}
+
+/* ARROW ANIMATION */
+
+#services .service-link:hover svg,
+#services .service-link:focus-visible svg {
+    transform: rotate(-45deg);
+
+    background: #76efff;
+    color: #071426;
+
+    box-shadow: 0 0 18px #76efff;
+}
+
+/* CLICK EFFECT */
+
+#services .service-link:active {
+    transform: scale(0.96);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    #services .service-link {
+        width: 100%;
+        font-size: 12px !important;
+        padding: 10px 12px 10px 18px;
+    }
+
+    #services .service-link svg {
+        width: 34px !important;
+        height: 34px !important;
+    }
+}
