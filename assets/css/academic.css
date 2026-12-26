@@ -1,0 +1,407 @@
+/* =====================================
+   NEXORA — MODERN ACADEMIC DESIGN
+   ===================================== */
+
+:root {
+    --navy: #10243b;
+    --burgundy: #782b3b;
+    --gold: #b39861;
+    --ivory: #f8f7f4;
+    --white: #ffffff;
+    --text: #202a35;
+    --muted: #596674;
+    --border: #e2e5e8;
+
+    --radius: 8px;
+    --transition: 0.2s ease;
+
+    --font-body: "Inter", "Segoe UI",
+                 Arial, sans-serif;
+
+    --font-heading: "Source Serif 4",
+                    Georgia, serif;
+}
+
+/* GENERAL */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--ivory);
+    color: var(--text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+    background: var(--burgundy);
+    color: white;
+}
+
+/* REMOVE DECORATIVE LIGHT EFFECTS */
+
+body::before,
+body::after,
+.floating-orb,
+.glow-orb,
+.particle-background,
+.ambient-glow {
+    display: none;
+}
+
+/* NAVIGATION */
+
+#header {
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    box-shadow: none;
+    backdrop-filter: none;
+}
+
+#header .navigation {
+    min-height: 84px;
+}
+
+#header .nav-menu > a {
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    text-shadow: none;
+    transition: color var(--transition);
+}
+
+#header .nav-menu > a:hover,
+#header .nav-menu > a.active {
+    color: var(--burgundy);
+}
+
+#header .nav-menu > a::after {
+    background: var(--burgundy);
+    box-shadow: none;
+    height: 2px;
+}
+
+/* NEXORA BRAND */
+
+#header .brand,
+#header .brand-name,
+#header .logo-text,
+#header .brand strong {
+    color: var(--navy);
+    background-image: none;
+    -webkit-text-fill-color: var(--navy);
+    text-shadow: none;
+}
+
+#header .brand small,
+#header .brand-tagline {
+    color: var(--burgundy);
+    -webkit-text-fill-color: var(--burgundy);
+    text-shadow: none;
+}
+
+#header img {
+    box-shadow: none;
+    filter: none;
+}
+
+/* HERO TYPOGRAPHY */
+
+#home h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 5vw, 72px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    color: #ffffff;
+    text-shadow: none;
+}
+
+#home h1 span {
+    background: none;
+    color: #ffffff;
+    -webkit-text-fill-color: #ffffff;
+    text-shadow: none;
+    font-size: inherit;
+}
+
+/* REMOVE HERO PARTICLES */
+
+#home canvas {
+    display: none;
+}
+
+/* MYANMAR TYPOGRAPHY */
+
+p[lang="my"] {
+    font-family: "Noto Sans Myanmar",
+                 "Myanmar Text",
+                 sans-serif;
+
+    font-size: 16px;
+    line-height: 2;
+    letter-spacing: 0;
+    font-weight: 400;
+}
+
+/* REMOVE AI PULSING EFFECT */
+
+.nx-live-dot {
+    display: none;
+}
+
+.floating-ai {
+    background: var(--navy);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    animation: none;
+    transition: background var(--transition);
+}
+
+.floating-ai:hover {
+    background: var(--burgundy);
+    transform: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    #header .navigation {
+        min-height: 70px;
+    }
+
+    #header .nav-menu {
+        background: white;
+    }
+
+    #header .menu-toggle {
+        color: var(--navy);
+        border-color: var(--border);
+        background: white;
+    }
+
+    #home h1 {
+        font-size: 36px;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+    }
+
+    p[lang="my"] {
+        font-size: 16px;
+        line-height: 2;
+    }
+}
+/* =========================================
+   NEXORA ACADEMIC DESIGN
+   TEXT VISIBILITY FIX
+========================================= */
+
+/* Navigation */
+
+#header {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e2e5e8 !important;
+    box-shadow: 0 2px 8px rgba(16,36,59,0.05) !important;
+}
+
+#header #nav-menu > a:not(.nx-student-login) {
+    color: #10243b !important;
+    -webkit-text-fill-color: #10243b !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+    text-shadow: none !important;
+}
+
+#header #nav-menu > a:not(.nx-student-login):hover,
+#header #nav-menu > a.active:not(.nx-student-login) {
+    color: #782b3b !important;
+    -webkit-text-fill-color: #782b3b !important;
+}
+
+
+/* Student Login Button */
+
+#header .nx-student-login {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+
+    background: #10243b !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+
+    border: 1px solid #10243b !important;
+    border-radius: 6px !important;
+
+    padding: 13px 22px !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+
+    transition: background-color 0.25s ease !important;
+}
+
+#header .nx-student-login * {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#header .nx-student-login svg {
+    stroke: #ffffff !important;
+    width: 18px;
+    height: 18px;
+}
+
+#header .nx-student-login:hover,
+#header .nx-student-login:focus-visible {
+    background: #782b3b !important;
+    border-color: #782b3b !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transform: none !important;
+}
+
+
+/* =========================================
+   NEXORA PHILOSOPHY
+========================================= */
+
+section:has(#philosophy-title) {
+    background: #f8f7f4 !important;
+    color: #10243b !important;
+    padding-block: 90px !important;
+}
+
+section:has(#philosophy-title)::before,
+section:has(#philosophy-title)::after {
+    display: none !important;
+}
+
+/* Main Heading */
+
+#philosophy-title {
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: clamp(28px, 2.6vw, 42px) !important;
+    font-weight: 600 !important;
+    line-height: 1.35 !important;
+    letter-spacing: -0.5px !important;
+
+    color: #10243b !important;
+    -webkit-text-fill-color: #10243b !important;
+
+    background: none !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+
+    margin-bottom: 25px !important;
+}
+
+/* Second Heading */
+
+#philosophy-title span {
+    color: #782b3b !important;
+    -webkit-text-fill-color: #782b3b !important;
+    background: none !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    font-size: inherit !important;
+}
+
+/* Myanmar Paragraphs */
+
+section:has(#philosophy-title) p {
+    font-family: "Noto Sans Myanmar",
+                 "Myanmar Text",
+                 sans-serif !important;
+
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 2.1 !important;
+    letter-spacing: normal !important;
+
+    color: #303d4b !important;
+    -webkit-text-fill-color: #303d4b !important;
+
+    opacity: 1 !important;
+    text-shadow: none !important;
+
+    margin-bottom: 20px !important;
+}
+
+/* Philosophy Label */
+
+section:has(#philosophy-title)
+:is(.eyebrow, .section-label, .section-tag,
+.section-kicker, .overline) {
+    color: #782b3b !important;
+    -webkit-text-fill-color: #782b3b !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    letter-spacing: 1.5px !important;
+    opacity: 1 !important;
+}
+
+
+/* =========================================
+   HERO TEXT
+========================================= */
+
+#home h1,
+#home h1 span {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    background: none !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+}
+
+#home p {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    opacity: 1 !important;
+    line-height: 2 !important;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    section:has(#philosophy-title) {
+        padding-block: 55px !important;
+    }
+
+    #philosophy-title {
+        font-size: 27px !important;
+        line-height: 1.4 !important;
+        letter-spacing: normal !important;
+    }
+
+    section:has(#philosophy-title) p {
+        font-size: 16px !important;
+        line-height: 2 !important;
+    }
+
+    #header .nx-student-login {
+        font-size: 14px !important;
+        padding: 12px 18px !important;
+    }
+
+}
