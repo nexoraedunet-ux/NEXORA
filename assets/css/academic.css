@@ -13,7 +13,7 @@ body {overflow-wrap:break-word}
 #header,#nav-menu {background:white}
 #header {box-shadow:none;border-bottom:1px solid var(--border)}
 .brand-name {font:800 clamp(22px,2.2vw,31px)/1 var(--body-font);letter-spacing:.12em}
-.brand-tagline {color:var(--burgundy);font:700 9px/1.4 var(--body-font);letter-spacing:.055em;margin-top:6px}
+
 .brand img {width:56px;height:56px}
 .navigation {min-height:82px;gap:12px}
 #nav-menu {gap:clamp(12px,1.45vw,24px)}
@@ -34,7 +34,7 @@ body {overflow-wrap:break-word}
 .hero-content {padding:clamp(54px,6vw,100px) 0 105px;animation:none}
 #home h1 {font-size:clamp(30px,4.65vw,72px);font-weight:700;letter-spacing:-.035em;line-height:1.1}
 #home h1 span {color:white;font:inherit;margin-top:4px}
-.hero-label,.section-label,.nx-reel-label {font-size:13px;font-weight:700;letter-spacing:.1em;line-height:1.6}
+.hero-label,.section-label,.nx-reel-label {font-size:14px;font-weight:700;letter-spacing:.055em;line-height:1.6}
 .hero-label {color:#ffebbf}
 #home .hero-description {color:white;max-width:600px}
 #home.hero .nx-strip {border:0;border-radius:5px;background:#10243bee;color:white}
@@ -89,7 +89,7 @@ main :is(.service-link,.text-link,.nx-reel-button):hover {text-decoration:underl
 @media(max-width:1250px){
   #nav-menu {gap:11px}
   #nav-menu a {font-size:13px}
-  .brand-tagline {font-size:8px}
+  
 }
 @media(max-width:1100px){
   #nav-menu {gap:0;max-height:min(72dvh,600px);overflow:auto}
@@ -103,7 +103,7 @@ main :is(.service-link,.text-link,.nx-reel-button):hover {text-decoration:underl
   .container,.nx-reel-container {width:calc(100% - 40px)}
   .brand {gap:8px;min-width:0}
   .brand img {width:42px;height:42px}
-  .brand-tagline {display:block;font-size:clamp(7px,2vw,9px);letter-spacing:0}
+  
   .top-bar,.hero-bottom,.floating-ai {display:none}
   #home h1 {font-size:clamp(26px,7.6vw,44px);overflow-wrap:anywhere}
   #home .hero-content {padding:48px 0}
@@ -131,3 +131,92 @@ main :is(.service-link,.text-link,.nx-reel-button):hover {text-decoration:underl
 @media(max-width:1200px){.floating-ai {display:none}}
 @media(min-width:1201px){.floating-ai {right:12px;bottom:12px}}
 .floating-ai[hidden] {display:none}
+
+/* Identity and reading rhythm */
+#header .brand-tagline {display:block;color:var(--burgundy);font:700 11px/1.4 var(--body-font);letter-spacing:.02em;margin-top:5px}
+#header .brand img {height:54px;width:54px;object-fit:contain}
+#header .brand-identity {min-width:0}
+#header #nav-menu a {font-size:15px}
+#header #nav-menu {gap:clamp(11px,1vw,20px)}
+#header .navigation {width:min(94%,1480px)}
+#header #menu-toggle {padding:0;line-height:1;border:1px solid var(--border);border-radius:4px;flex-shrink:0}
+#main-content .section-title {text-wrap:balance}
+#main-content .section-heading {margin-bottom:36px}
+#main-content .section-description {margin-inline:auto}
+#main-content .directory-note {line-height:1.7}
+#main-content #contact .section-heading {margin-bottom:0}
+#main-content #services article {padding:0 0 18px;border:none;border-bottom:1px solid var(--border);border-radius:0}
+#services .service-grid {row-gap:40px}
+#services .service-card .nexora-card-photo {aspect-ratio:3/2}
+#services .service-top {display:none}
+/* One lead photograph, followed by three smaller campus stories */
+#universities .destination-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+#universities .destination-card {border:none;border-radius:0;background:transparent;color:white;padding:0}
+#universities article :is(h3,p) {color:white}
+#universities .text-link {color:#f8dfa9}
+#universities .destination-card:first-child {display:grid;grid-template-columns:1.1fr 1fr;align-content:center;align-items:center;column-gap:5%;padding-bottom:36px;border-bottom:1px solid #506175}
+#universities .destination-card:first-child {grid-column:1/-1}
+#universities .destination-card:first-child .nexora-card-photo {grid-row:1/4;aspect-ratio:16/9;margin:0}
+#universities .destination-card:first-child h3 {font:700 clamp(26px,2.4vw,38px)/1.2 var(--heading-font);align-self:end}
+#universities .destination-card:first-child a {align-self:start;margin:0}
+#universities .destination-card:first-child:not(.has-student-photo) {display:flex}
+#universities .destination-card:not(:first-child) .nexora-card-photo {aspect-ratio:16/9}
+/* Subject directory */
+#programs .service-grid,#scholarships .service-grid {grid-template-columns:1fr;gap:0;max-width:1040px;margin-inline:auto}
+#programs .service-card {display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:6px 28px;align-items:center;padding:22px 0;min-height:0;border:0;border-bottom:1px solid var(--border);background:none;border-radius:0}
+#programs .service-card .nexora-card-photo {grid-area:1/1/3/2;aspect-ratio:4/3;margin:0}
+#programs .service-card h3 {grid-area:1/2;margin:0}
+#programs .service-card p {grid-area:2/2;margin:0}
+#programs .service-card a {grid-area:1/3/3/4;margin:0}
+#programs .service-card:not(.has-student-photo) {grid-template-columns:0 1fr auto}
+/* Financial support */
+#scholarships .grant {border-bottom:1px solid #c9d0d7}
+.grant summary {list-style:none;display:flex;gap:16px;align-items:center;justify-content:space-between;font:700 clamp(18px,1.6vw,24px)/1.45 var(--body-font);cursor:pointer;padding:24px 0;color:var(--navy)}
+.grant summary::-webkit-details-marker {display:none}
+.grant summary::after {content:"+";font:400 28px/1 var(--body-font);color:var(--burgundy)}
+.grant[open] summary::after {content:"−"}
+.grant-body {padding:0 0 24px;max-width:740px;line-height:2;font-size:16px}
+.grant-body a {margin-top:8px}
+/* Application timeline */
+#applications {background:white}
+#applications .journey-grid {grid-template-columns:1fr;max-width:850px;margin:auto;gap:0}
+#applications .journey-step {display:grid;grid-template-columns:48px 1fr 120px;align-items:start;gap:6px 22px;min-height:0;padding:0 0 36px;border:0;border-radius:0;background:none}
+#applications .journey-step:not(:last-child)::after {content:"";position:absolute;top:42px;left:20px;bottom:0;border-left:1px solid #b3bdc7}
+#applications .journey-step .step-number {grid-area:1/1;position:static;width:41px;height:41px;margin:0;border:1px solid var(--border);border-radius:50%;display:grid;place-items:center;font:700 15px var(--body-font);opacity:1}
+#applications .journey-step .nexora-card-photo {grid-area:1/3/4/4;margin:0}
+#applications .journey-step :is(h3,p,a) {grid-column:2;margin:0}
+#applications .journey-step h3 {grid-row:1;align-self:center}
+#applications .journey-step p {grid-row:2}
+#applications .journey-step a {grid-row:3}
+@media(max-width:1250px){
+ #header #nav-menu a {font-size:13px}
+ #header .brand-tagline {font-size:10px}
+}
+@media(max-width:1100px){
+ #header #nav-menu {gap:0}
+ #header #nav-menu a {font-size:16px}
+}
+@media(max-width:800px){
+ #universities .destination-grid {grid-template-columns:1fr}
+ #universities .destination-card:first-child {display:flex;align-items:stretch}
+ #universities .destination-card:first-child h3 {align-self:start}
+ #programs .service-card,#programs .service-card:not(.has-student-photo) {display:flex;align-items:flex-start;gap:12px}
+ #programs .service-card .nexora-card-photo {aspect-ratio:16/9}
+ #applications .journey-step {grid-template-columns:42px minmax(0,1fr);gap:8px 12px}
+ #applications .journey-step .nexora-card-photo {grid-area:2/2;aspect-ratio:2/1}
+ #applications .journey-step p {grid-row:3}
+ #applications .journey-step a {grid-row:4}
+ #header .brand img {width:40px;height:40px}
+ #header .brand-tagline {white-space:normal;overflow-wrap:normal;text-wrap:balance}
+ #header .navigation {padding-block:10px}
+}
+#header .brand {flex-shrink:1;min-width:0}
+#header .brand img {flex-shrink:0}
+#scholarships .grant-body {display:grid;grid-template-columns:150px 1fr;gap:0 24px;align-items:start}
+#scholarships .grant-body img {width:100%;aspect-ratio:4/3;object-fit:cover;grid-row:1/3;border-radius:4px}
+#scholarships .grant-body a {grid-column:2}
+@media(max-width:600px){
+ #scholarships .grant-body {display:block}
+ #scholarships .grant-body img {aspect-ratio:16/9;margin-bottom:12px}
+ #header .brand-tagline {max-width:195px}
+}
