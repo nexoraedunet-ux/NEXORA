@@ -1,407 +1,133 @@
-/* =====================================
-   NEXORA — MODERN ACADEMIC DESIGN
-   ===================================== */
-
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&display=swap');
+/* Homepage theme. Load after style.css, without future.css. */
 :root {
-    --navy: #10243b;
-    --burgundy: #782b3b;
-    --gold: #b39861;
-    --ivory: #f8f7f4;
-    --white: #ffffff;
-    --text: #202a35;
-    --muted: #596674;
-    --border: #e2e5e8;
-
-    --radius: 8px;
-    --transition: 0.2s ease;
-
-    --font-body: "Inter", "Segoe UI",
-                 Arial, sans-serif;
-
-    --font-heading: "Source Serif 4",
-                    Georgia, serif;
+  --navy:#10243b; --burgundy:#782b3b; --gold:#b39861; --gold-dark:#775720;
+  --ivory:#f8f7f4; --border:#d5dce3; --text:#233447; --muted:#435569;
+  --body-font:Manrope,"Segoe UI","Noto Sans Myanmar","Myanmar Text",sans-serif;
+  --heading-font:Georgia,"Noto Sans Myanmar","Myanmar Text",serif;
+  --transition:.18s ease;
 }
-
-/* GENERAL */
-
-html {
-    scroll-behavior: smooth;
+html {scroll-padding-top:100px}
+body {overflow-wrap:break-word}
+:focus-visible {outline:3px solid #bb7c26;outline-offset:4px}
+#header,#nav-menu {background:white}
+#header {box-shadow:none;border-bottom:1px solid var(--border)}
+.brand-name {font:800 clamp(22px,2.2vw,31px)/1 var(--body-font);letter-spacing:.12em}
+.brand-tagline {color:var(--burgundy);font:700 9px/1.4 var(--body-font);letter-spacing:.055em;margin-top:6px}
+.brand img {width:56px;height:56px}
+.navigation {min-height:82px;gap:12px}
+#nav-menu {gap:clamp(12px,1.45vw,24px)}
+#nav-menu a {color:var(--navy);font-size:14px;letter-spacing:0;text-transform:none;white-space:nowrap}
+#nav-menu a:is(:hover,.active) {color:var(--burgundy)}
+#nav-menu a:not(.portal-btn)::after {background:var(--burgundy)}
+#nav-menu a.portal-btn {
+  color:white;background:var(--navy);border:0;border-radius:5px;
+  padding:12px 16px;min-height:46px;justify-content:center;opacity:1;
 }
-
-body {
-    background: var(--ivory);
-    color: var(--text);
-    font-family: var(--font-body);
-    -webkit-font-smoothing: antialiased;
+#nav-menu a.portal-btn:is(:hover,:focus-visible) {background:var(--burgundy);color:white}
+#nav-menu a.portal-btn svg {color:inherit;stroke:currentColor}
+#menu-toggle {color:var(--navy);font-size:24px;min-width:44px;min-height:44px}
+#home .hero-decoration,.service-number,.service-card::before,.destination-card::before,
+.destination-card::after,.about-image::before,.about-image::after,.journey-step::before {display:none}
+#home.hero .hero-overlay {background:linear-gradient(90deg,#09192ef5,#09192ec7 48%,#09192e38)}
+#home {background-size:cover;background-position:center}
+.hero-content {padding:clamp(54px,6vw,100px) 0 105px;animation:none}
+#home h1 {font-size:clamp(30px,4.65vw,72px);font-weight:700;letter-spacing:-.035em;line-height:1.1}
+#home h1 span {color:white;font:inherit;margin-top:4px}
+.hero-label,.section-label,.nx-reel-label {font-size:13px;font-weight:700;letter-spacing:.1em;line-height:1.6}
+.hero-label {color:#ffebbf}
+#home .hero-description {color:white;max-width:600px}
+#home.hero .nx-strip {border:0;border-radius:5px;background:#10243bee;color:white}
+#home.hero .nx-strip button {width:44px;height:44px;border-radius:4px}
+#home.hero .nx-strip button:last-child {background:white;color:var(--navy)}
+main .btn,main .btn:hover {border-radius:5px;box-shadow:none;transform:none;letter-spacing:.025em;font-size:13px}
+main .btn-dark {background:var(--navy);color:white;border-color:var(--navy)}
+main .btn-dark:hover {background:var(--burgundy);color:white}
+#home .btn-gold {color:var(--navy);background:white;border:1px solid white}
+#home .btn-outline {color:white;background:#10243bcc;border:1px solid white}
+#home .btn:hover {background:var(--burgundy);color:white}
+.section,.nx-reel-section,.support {padding-block:clamp(48px,6vw,92px)}
+.nx-reel-section,#services,#programs,#contact {background:white}
+#about,#scholarships,#applications {background:var(--ivory)}
+.nx-reel-container,.support {display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.nx-reel-container {width:min(90%,1180px);margin:auto}
+.nx-reel-frame {width:min(100%,298px);aspect-ratio:267/476;margin:auto;overflow:hidden;border-radius:6px;background:var(--navy)}
+.nx-reel-frame iframe {display:block;width:100%;height:100%}
+.nx-reel-label,.section-label {color:var(--burgundy);margin-bottom:16px}
+#campus-title,#philosophy-title,.section-title,.support h2 {color:var(--navy);font:700 clamp(28px,3vw,44px)/1.24 var(--heading-font);margin-bottom:20px;letter-spacing:-.025em}
+#philosophy-title span,#campus-title span,.section-title em {color:var(--burgundy);font-style:normal}
+.myanmar-heading {font:600 clamp(22px,2.5vw,34px)/1.85 var(--body-font)}
+main :is(.about-content,.nx-reel-content,.support,.service-card,.journey-step,.destination-card) p,
+main .section-description,main .hero-description {font:400 16px/2 var(--body-font);letter-spacing:normal;color:var(--text);opacity:1;margin-bottom:18px}
+.about-image {padding:0;background:none;border:0}
+.about-image img.nexora-team-photo {border:0;border-radius:5px}
+#universities {background:var(--navy)}
+#universities :is(.section-title,.section-description,.directory-note) {color:white}
+#universities :is(.section-label,.section-title em) {color:#f2d9a8}
+main :is(.service-grid,.destination-grid,.journey-grid) {gap:24px}
+main :is(.service-card,.destination-card,.journey-step),
+main :is(.service-card,.destination-card,.journey-step):hover {
+  display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;
+  min-width:0;padding:22px;background:white;border:1px solid var(--border);
+  border-radius:6px;box-shadow:none;transform:none;text-align:left;color:var(--navy)
 }
-
-::selection {
-    background: var(--burgundy);
-    color: white;
+main article :is(.service-top,.service-icon),main article>svg,main .destination-card>span {display:none}
+main article h3 {font:700 clamp(21px,1.75vw,28px)/1.28 var(--body-font);margin:14px 0;color:var(--navy)}
+main article .nexora-card-photo {width:100%;border:0;border-radius:3px;margin:0 0 8px}
+main article.has-student-photo:hover .nexora-card-photo img {transform:none}
+main :is(.service-link,.text-link,.nx-reel-button) {
+  display:inline-flex;gap:9px;align-items:center;margin-top:auto;min-height:44px;
+  color:var(--burgundy);font:700 15px/1.5 var(--body-font);letter-spacing:0;text-transform:none
 }
-
-/* REMOVE DECORATIVE LIGHT EFFECTS */
-
-body::before,
-body::after,
-.floating-orb,
-.glow-orb,
-.particle-background,
-.ambient-glow {
-    display: none;
+main :is(.service-link,.text-link,.nx-reel-button):hover {text-decoration:underline;text-underline-offset:5px;color:var(--navy)}
+.support {align-items:start}
+.support section {min-width:0;border-top:1px solid var(--gold);padding-top:24px}
+.footer {background:var(--navy);padding-bottom:82px}
+.footer :is(p,a,.footer-bottom) {color:#e0e7ef}
+.footer a:hover {color:white;text-decoration:underline}
+.floating-ai,.floating-ai:hover {color:white;background:var(--navy);border:1px solid #ced8e2;box-shadow:none;border-radius:6px;transform:none;min-height:46px;padding:10px 14px}
+@media(max-width:1250px){
+  #nav-menu {gap:11px}
+  #nav-menu a {font-size:13px}
+  .brand-tagline {font-size:8px}
 }
-
-/* NAVIGATION */
-
-#header {
-    background: #ffffff;
-    border-bottom: 1px solid var(--border);
-    box-shadow: none;
-    backdrop-filter: none;
+@media(max-width:1100px){
+  #nav-menu {gap:0;max-height:min(72dvh,600px);overflow:auto}
+  #nav-menu a {font-size:16px;min-height:46px}
+  #nav-menu.open {display:flex}
+  .navigation {min-height:72px}
+  #home.hero .hero-overlay {background:#09192ebd}
 }
-
-#header .navigation {
-    min-height: 84px;
+@media(max-width:800px){
+  .nx-reel-container,.support,.about-grid,main :is(.service-grid,.destination-grid,.journey-grid) {grid-template-columns:minmax(0,1fr)}
+  .container,.nx-reel-container {width:calc(100% - 40px)}
+  .brand {gap:8px;min-width:0}
+  .brand img {width:42px;height:42px}
+  .brand-tagline {display:block;font-size:clamp(7px,2vw,9px);letter-spacing:0}
+  .top-bar,.hero-bottom,.floating-ai {display:none}
+  #home h1 {font-size:clamp(26px,7.6vw,44px);overflow-wrap:anywhere}
+  #home .hero-content {padding:48px 0}
+  .hero-label {letter-spacing:.05em}
+  .hero-label::before {display:none}
+  .hero-buttons {display:grid;grid-template-columns:minmax(0,1fr)}
+  .hero-buttons .btn {width:100%;padding-inline:8px}
+  .section-label {letter-spacing:.045em}
+  .about-content,.about-image,.nx-reel-content,.nx-reel-visual {min-width:0}
+  #back-to-top {bottom:12px;right:12px;width:44px;height:44px}
+  .footer {padding-bottom:60px}
 }
-
-#header .nav-menu > a {
-    color: var(--navy);
-    font-size: 15px;
-    font-weight: 500;
-    letter-spacing: 0;
-    text-transform: none;
-    text-shadow: none;
-    transition: color var(--transition);
-}
-
-#header .nav-menu > a:hover,
-#header .nav-menu > a.active {
-    color: var(--burgundy);
-}
-
-#header .nav-menu > a::after {
-    background: var(--burgundy);
-    box-shadow: none;
-    height: 2px;
-}
-
-/* NEXORA BRAND */
-
-#header .brand,
-#header .brand-name,
-#header .logo-text,
-#header .brand strong {
-    color: var(--navy);
-    background-image: none;
-    -webkit-text-fill-color: var(--navy);
-    text-shadow: none;
-}
-
-#header .brand small,
-#header .brand-tagline {
-    color: var(--burgundy);
-    -webkit-text-fill-color: var(--burgundy);
-    text-shadow: none;
-}
-
-#header img {
-    box-shadow: none;
-    filter: none;
-}
-
-/* HERO TYPOGRAPHY */
-
-#home h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(38px, 5vw, 72px);
-    font-weight: 600;
-    line-height: 1.15;
-    letter-spacing: -1px;
-    color: #ffffff;
-    text-shadow: none;
-}
-
-#home h1 span {
-    background: none;
-    color: #ffffff;
-    -webkit-text-fill-color: #ffffff;
-    text-shadow: none;
-    font-size: inherit;
-}
-
-/* REMOVE HERO PARTICLES */
-
-#home canvas {
-    display: none;
-}
-
-/* MYANMAR TYPOGRAPHY */
-
-p[lang="my"] {
-    font-family: "Noto Sans Myanmar",
-                 "Myanmar Text",
-                 sans-serif;
-
-    font-size: 16px;
-    line-height: 2;
-    letter-spacing: 0;
-    font-weight: 400;
-}
-
-/* REMOVE AI PULSING EFFECT */
-
-.nx-live-dot {
-    display: none;
-}
-
-.floating-ai {
-    background: var(--navy);
-    color: white;
-    border: none;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-    animation: none;
-    transition: background var(--transition);
-}
-
-.floating-ai:hover {
-    background: var(--burgundy);
-    transform: none;
-}
-
-/* MOBILE */
-
-@media (max-width: 768px) {
-
-    #header .navigation {
-        min-height: 70px;
-    }
-
-    #header .nav-menu {
-        background: white;
-    }
-
-    #header .menu-toggle {
-        color: var(--navy);
-        border-color: var(--border);
-        background: white;
-    }
-
-    #home h1 {
-        font-size: 36px;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-    }
-
-    p[lang="my"] {
-        font-size: 16px;
-        line-height: 2;
-    }
-}
-/* =========================================
-   NEXORA ACADEMIC DESIGN
-   TEXT VISIBILITY FIX
-========================================= */
-
-/* Navigation */
-
-#header {
-    background: #ffffff !important;
-    border-bottom: 1px solid #e2e5e8 !important;
-    box-shadow: 0 2px 8px rgba(16,36,59,0.05) !important;
-}
-
-#header #nav-menu > a:not(.nx-student-login) {
-    color: #10243b !important;
-    -webkit-text-fill-color: #10243b !important;
-    opacity: 1 !important;
-    font-weight: 600 !important;
-    font-size: 15px !important;
-    text-shadow: none !important;
-}
-
-#header #nav-menu > a:not(.nx-student-login):hover,
-#header #nav-menu > a.active:not(.nx-student-login) {
-    color: #782b3b !important;
-    -webkit-text-fill-color: #782b3b !important;
-}
-
-
-/* Student Login Button */
-
-#header .nx-student-login {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 10px !important;
-
-    background: #10243b !important;
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-
-    border: 1px solid #10243b !important;
-    border-radius: 6px !important;
-
-    padding: 13px 22px !important;
-    font-size: 15px !important;
-    font-weight: 600 !important;
-
-    opacity: 1 !important;
-    visibility: visible !important;
-    text-shadow: none !important;
-    box-shadow: none !important;
-
-    transition: background-color 0.25s ease !important;
-}
-
-#header .nx-student-login * {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-}
-
-#header .nx-student-login svg {
-    stroke: #ffffff !important;
-    width: 18px;
-    height: 18px;
-}
-
-#header .nx-student-login:hover,
-#header .nx-student-login:focus-visible {
-    background: #782b3b !important;
-    border-color: #782b3b !important;
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-    transform: none !important;
-}
-
-
-/* =========================================
-   NEXORA PHILOSOPHY
-========================================= */
-
-section:has(#philosophy-title) {
-    background: #f8f7f4 !important;
-    color: #10243b !important;
-    padding-block: 90px !important;
-}
-
-section:has(#philosophy-title)::before,
-section:has(#philosophy-title)::after {
-    display: none !important;
-}
-
-/* Main Heading */
-
-#philosophy-title {
-    font-family: Georgia, "Times New Roman", serif !important;
-    font-size: clamp(28px, 2.6vw, 42px) !important;
-    font-weight: 600 !important;
-    line-height: 1.35 !important;
-    letter-spacing: -0.5px !important;
-
-    color: #10243b !important;
-    -webkit-text-fill-color: #10243b !important;
-
-    background: none !important;
-    text-shadow: none !important;
-    opacity: 1 !important;
-
-    margin-bottom: 25px !important;
-}
-
-/* Second Heading */
-
-#philosophy-title span {
-    color: #782b3b !important;
-    -webkit-text-fill-color: #782b3b !important;
-    background: none !important;
-    text-shadow: none !important;
-    opacity: 1 !important;
-    font-size: inherit !important;
-}
-
-/* Myanmar Paragraphs */
-
-section:has(#philosophy-title) p {
-    font-family: "Noto Sans Myanmar",
-                 "Myanmar Text",
-                 sans-serif !important;
-
-    font-size: 16px !important;
-    font-weight: 400 !important;
-    line-height: 2.1 !important;
-    letter-spacing: normal !important;
-
-    color: #303d4b !important;
-    -webkit-text-fill-color: #303d4b !important;
-
-    opacity: 1 !important;
-    text-shadow: none !important;
-
-    margin-bottom: 20px !important;
-}
-
-/* Philosophy Label */
-
-section:has(#philosophy-title)
-:is(.eyebrow, .section-label, .section-tag,
-.section-kicker, .overline) {
-    color: #782b3b !important;
-    -webkit-text-fill-color: #782b3b !important;
-    font-size: 14px !important;
-    font-weight: 600 !important;
-    letter-spacing: 1.5px !important;
-    opacity: 1 !important;
-}
-
-
-/* =========================================
-   HERO TEXT
-========================================= */
-
-#home h1,
-#home h1 span {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-    background: none !important;
-    opacity: 1 !important;
-    text-shadow: none !important;
-}
-
-#home p {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-    opacity: 1 !important;
-    line-height: 2 !important;
-}
-
-
-/* =========================================
-   MOBILE RESPONSIVE
-========================================= */
-
-@media (max-width: 768px) {
-
-    section:has(#philosophy-title) {
-        padding-block: 55px !important;
-    }
-
-    #philosophy-title {
-        font-size: 27px !important;
-        line-height: 1.4 !important;
-        letter-spacing: normal !important;
-    }
-
-    section:has(#philosophy-title) p {
-        font-size: 16px !important;
-        line-height: 2 !important;
-    }
-
-    #header .nx-student-login {
-        font-size: 14px !important;
-        padding: 12px 18px !important;
-    }
-
-}
+@media(prefers-reduced-motion:reduce){html {scroll-behavior:auto}}
+#home.hero .nx-strip button:last-child {font-size:0}
+#home.hero .nx-strip button:last-child::before {content:"";border-left:12px solid currentColor;border-block:8px solid transparent}
+#home.hero .nx-strip button[aria-label="Pause slideshow"]::before {width:12px;height:16px;border:0;border-inline:4px solid currentColor}
+#main-content .service-card.has-student-photo:hover {box-shadow:none;border-color:var(--border)}
+#main-content .nexora-card-photo {aspect-ratio:4/3}
+#main-content .nexora-card-photo img {object-position:center 35%}
+#main-content .service-icon {display:none}
+#main-content .step-number {color:var(--burgundy);background:none}
+#main-content .directory-note {font-size:14px}
+#main-content .hero-description {color:white}
+#main-content .service-link svg {height:18px;width:18px;transform:none}
+@media(max-width:1200px){.floating-ai {display:none}}
+@media(min-width:1201px){.floating-ai {right:12px;bottom:12px}}
+.floating-ai[hidden] {display:none}
