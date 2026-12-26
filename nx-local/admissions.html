@@ -50,16 +50,42 @@ caption,th:first-child{text-align:left}
 caption{padding:5px 4px 13px}
 td{color:#8df5ee;font-weight:700;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.paths{grid-template-columns:1fr}table{font-size:13px}.estimate{padding:5px}th,td{padding:9px 2px}}
+
+main > section[hidden]{display:none}
+#apply a[aria-current="location"]{background:#8df5ee;color:#071121;border-color:#8df5ee;box-shadow:0 0 18px #8df5ee30}
+#apply a{min-height:44px;display:flex;align-items:center}
+.brand-copy {
+    line-height: 1.15;
+}
+
+.brand-copy small {
+    display: block;
+    margin-top: 5px;
+    color: #98efef;
+    font-size: clamp(8px, 1vw, 10px);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
 </style>
+<noscript><style>main>section[hidden]:target,main>section[hidden]:has(:target){display:block}</style></noscript>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="../index.html#home"><img src="../assets/images/logo.jpg" alt="" onerror="this.hidden=true">NEXORA</a><a href="../index.html#services">← Our Services</a></div></header>
+<header><div class="wrap"><a class="brand" href="../index.html#home"><img src="../assets/images/logo.jpg" alt="" onerror="this.hidden=true"><span class="brand-copy">
+    NEXORA
+    <small>
+        NEXT GENERATION . FUTURE OPPORTUNITIES
+    </small>
+</span>
+</a><a href="../index.html#services">← Our Services</a></div></header>
 <main id="prepare">
 <small>Thonburi University · Undergraduate</small>
 <h1>Admission <span>Requirements</span></h1>
 <p lang="my">ထွန်ဘူရီတက္ကသိုလ်မှာ ဘွဲ့ကြိုတက်ချင်ရင် ကိုယ်ဘယ်နိုင်ငံမှာ ပညာသင်ခဲ့လဲ၊ ဘယ်အဆင့်အထိ ပြီးမြောက်ထားလဲဆိုတာကနေ စပြီး လေ့လာကြည့်ပါ။</p>
-<nav id="apply" aria-label="Applicant guides"><a href="#myanmar">Myanmar</a><a href="#thai">Thailand</a><a href="#international">International</a></nav>
-<section id="myanmar">
+<nav id="apply" aria-label="Applicant guides"><a aria-controls="myanmar" href="#myanmar">Myanmar</a><a aria-controls="thai" href="#thai">Thailand</a><a aria-controls="international" href="#international">International</a></nav>
+<p id="choose-guide" lang="my">သက်ဆိုင်ရာ ဝင်ခွင့်လမ်းညွှန်ကို ဖတ်ဖို့ အပေါ်က ခလုတ်တစ်ခုကို ရွေးပါ။</p>
+<section hidden id="myanmar">
 <small>01 · Myanmar Students</small>
 <h2 lang="my">မြန်မာကျောင်းသားများအတွက် ဝင်ခွင့်လမ်းညွှန်</h2>
 <p lang="my">ဘန်ကောက်မြို့က ထွန်ဘူရီတက္ကသိုလ်မှာ ဘွဲ့ကြိုသင်ယူရင်း အလုပ်သင်ဆင်းဖို့ စိတ်ဝင်စားရင် ကိုယ်အောင်မြင်ထားတဲ့ အတန်းအလိုက် အောက်က လမ်းကြောင်းနှစ်ခုကို နှိုင်းယှဉ်ကြည့်နိုင်ပါတယ်။ ဒီအချက်အလက်တွေက သင်တန်းစီစဉ်သူရဲ့ အစီအစဉ်အတွက် ဖြစ်ပါတယ်။</p>
@@ -98,21 +124,46 @@ td{color:#8df5ee;font-weight:700;font-variant-numeric:tabular-nums}
 <p lang="my">ဒီနံပါတ်တွေက သင်တန်းစီစဉ်သူရဲ့ စုံစမ်းရန်နံပါတ်တွေပါ။ ဝင်ခွင့်၊ ကျောင်းလခနဲ့ အကြိုသင်တန်း အသိအမှတ်ပြုမှုကို ထွန်ဘူရီတက္ကသိုလ်ထံ သီးခြားအတည်ပြုပါ။</p>
 <a href="#prepare">↑ Back to admission guides</a>
 </section>
-<section id="thai">
+<section hidden id="thai">
 <small>02 · Thai Students</small>
 <h2 lang="my">ထိုင်းကျောင်းသားများအတွက်</h2>
 <p lang="my">ထွန်ဘူရီတက္ကသိုလ်ရဲ့ ဝင်ခွင့်ကြေညာချက်အရ ထိုင်းအထက်တန်း (ม.6)၊ အသက်မွေးဝမ်းကျောင်းပညာ (ปวช.) ဒါမှမဟုတ် ကျောင်းပြင်ပ အထက်တန်းပညာရေး (กศน.) ပြီးမြောက်ထားရင် ဘွဲ့ကြိုတက်ဖို့ လျှောက်နိုင်ပါတယ်။ အဆင့်မြင့် အသက်မွေးဝမ်းကျောင်း ဒီပလိုမာ (ปวส.) ရရှိထားရင် ယခင်သင်ယူခဲ့တဲ့ ဘာသာရပ်တွေကို လွှဲပြောင်းအသိအမှတ်ပြုပေးဖို့ တောင်းဆိုနိုင်ပါတယ်။</p>
 <p lang="my">လျှောက်ထားဖို့ <b>အမှတ်စာရင်း၊ ထိုင်းနိုင်ငံသားမှတ်ပုံတင်၊ အိမ်ထောင်စုစာရင်းနဲ့ ဓာတ်ပုံ</b> ပြင်ဆင်ထားပါ။ မိတ္တူဘယ်နှစောင်လိုမလဲ၊ ဓာတ်ပုံအရွယ်အစား ဘယ်လောက်လဲဆိုတာ လျှောက်မယ့်ဝင်ခွင့်ကာလအတွက် ပြန်စစ်ပါ။</p>
 <p lang="my">မေဂျာအလိုက် လက်ရှိကျောင်းလခကို အတည်မပြုရသေးပါ။ ပထမအကြိမ် ပေးသွင်းရမယ့်ငွေနဲ့ တစ်စာသင်နှစ်ဝက်စာ စုစုပေါင်းကုန်ကျစရိတ်ကို ခွဲမေးပါ။ ဘာသာရပ်လွှဲပြောင်းမယ်ဆိုရင် အသိအမှတ်ပြုမယ့် ဘာသာရပ်တွေကို သိပြီးမှ ကျန်သင်တန်းကာလနဲ့ ကုန်ကျစရိတ်ကို တွက်ချက်နိုင်ပါမယ်။</p>
 <p class="translation" lang="th">ผู้จบ ม.6 ปวช. หรือ กศน. ระดับมัธยมศึกษาตอนปลาย สามารถสมัครเรียนระดับปริญญาตรีได้ ส่วนผู้จบ ปวส. สามารถขอเทียบโอนรายวิชาตามเงื่อนไขของหลักสูตรได้ เตรียมใบเกรด บัตรประชาชน ทะเบียนบ้าน และรูปถ่าย และสอบถามมหาวิทยาลัยเกี่ยวกับค่าใช้จ่ายแรกเข้าและค่าเล่าเรียนต่อภาคการศึกษาของสาขาที่เลือก</p>
+<a href="#prepare">↑ Back to admission guides</a>
 </section>
-<section id="international">
+<section hidden id="international">
 <small>03 · International Students</small>
 <h2 lang="my">အခြားနိုင်ငံမှ ကျောင်းသားများအတွက်</h2>
 <p lang="my">အခြားနိုင်ငံမှာ ပညာသင်ခဲ့ရင် မိမိရဲ့ နိုင်ငံသားဖြစ်မှု၊ ပညာသင်ခဲ့တဲ့နိုင်ငံ၊ အမြင့်ဆုံး ပညာအရည်အချင်းနဲ့ တက်ချင်တဲ့မေဂျာကို ဖော်ပြပြီး တက္ကသိုလ်ထံ ဆွေးနွေးပါ။ အောင်လက်မှတ်နဲ့ အမှတ်စာရင်းကို ကြိုပြင်ထားရင် မိမိရဲ့ အရည်အချင်းနဲ့ တိုက်ရိုက်လျှောက်နိုင်မလားဆိုတာ မေးမြန်းဖို့ ပိုလွယ်ပါတယ်။</p>
 <p lang="my">လက်မှတ်တွေကို ဘာသာပြန်ပြီး အတည်ပြုဖို့ လိုသလား၊ ပညာအရည်အချင်း တန်းတူညီမျှကြောင်း အထောက်အထားနဲ့ ထိုင်းစာ ဒါမှမဟုတ် အင်္ဂလိပ်စာ စာမေးပွဲရလဒ် တင်ပြရမလားဆိုတာ မေးမြန်းပါ။ နိုင်ငံတိုင်းအတွက် တူညီတဲ့ သတ်မှတ်ချက်ကို အတည်မပြုရသေးပါ။</p>
 <p lang="my">ကျောင်းလခအတိအကျ သိနိုင်ဖို့ ရွေးချယ်ထားတဲ့မေဂျာနဲ့ စတင်တက်ရောက်မယ့် စာသင်နှစ်ဝက်ကို ဖော်ပြပြီး ကုန်ကျစရိတ် အသေးစိတ် တောင်းယူပါ။ စာရွက်စာတမ်း ဘာသာပြန်ခနဲ့ အတည်ပြုခတွေ လိုအပ်ရင် သီးခြားထည့်တွက်ပါ။</p>
 <p class="translation" lang="en">Tell TRU where you studied, your nationality, your highest qualification and your preferred program. Have your certificate and transcript ready for review. Ask whether direct entry is possible and whether you need certified translations, proof of equivalency or language test results. Request a fee breakdown for your program and intake before paying.</p>
+<a href="#prepare">↑ Back to admission guides</a>
 </section>
 <footer><p lang="my">NEXORA က ဝင်ခွင့်ဆိုင်ရာ လမ်းညွှန်ချက်တွေကို စုစည်းဖော်ပြထားပါတယ်။ ကျောင်းဝင်ခွင့်ကို ထွန်ဘူရီတက္ကသိုလ်က ဆုံးဖြတ်ပါတယ်။</p><a href="../index.html#services">← Back to Our Services</a></footer>
-</main></body></html>
+</main><script>
+(() => {
+ const links = document.querySelectorAll('#apply a[aria-controls]');
+ const menu = document.getElementById('apply');
+ function displayGuide() {
+   const target = document.getElementById(location.hash.slice(1));
+   const current = target?.closest('main > section');
+   for (const link of links) {
+     const guide = document.getElementById(link.getAttribute('aria-controls'));
+     guide.hidden = guide !== current;
+     if (guide.hidden) link.removeAttribute('aria-current');
+     else link.setAttribute('aria-current','location');
+   }
+   document.getElementById('choose-guide').hidden = !!current;
+   if (current) {
+     if (target === current) menu.scrollIntoView({block:'nearest'});
+     else target.scrollIntoView({block:'start'});
+   }
+ }
+ window.addEventListener('hashchange', displayGuide);
+ window.addEventListener('pageshow', displayGuide);
+ displayGuide();
+})();
+</script></body></html>
