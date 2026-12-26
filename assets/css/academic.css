@@ -282,3 +282,107 @@ body > a.floating-ai:hover {
         right: 15px !important;
     }
 }
+/* =====================================
+   NEXORA ACADEMIC FEATURE BAR
+===================================== */
+
+#main-content .feature-bar {
+    background: #10243b;
+    border: 0;
+    padding: 32px 0;
+}
+
+.nx-guides {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.nx-guides article {
+    padding: 4px 24px;
+}
+
+.nx-guides article + article {
+    border-left: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Heading */
+
+#main-content .nx-guides h3 {
+    font-family: var(--body-font);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #ffffff;
+    margin: 0 0 8px;
+}
+
+/* Description */
+
+#main-content .nx-guides p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.65;
+    color: #e2eaf3;
+    margin: 0;
+}
+
+/* Mobile & Tablet */
+
+@media (max-width: 900px) {
+
+    .nx-guides {
+        grid-template-columns: 1fr;
+    }
+
+    .nx-guides article {
+        padding: 18px 0;
+    }
+
+    .nx-guides article + article {
+        border-left: none;
+        border-top: 1px solid rgba(255,255,255,0.25);
+    }
+
+    #main-content .feature-bar {
+        padding: 8px 0;
+    }
+
+}
+/* MYANMAR STUDENTS' MEMORIES */
+
+#nx-campus-gallery .nxv-intro {
+    max-width: 900px;
+    margin: 24px 0 36px;
+}
+
+#nx-campus-gallery .nxv-intro h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 2vw, 30px);
+    font-weight: 600;
+    color: #782b3b;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+#nx-campus-gallery .nxv-intro p {
+    font-family: "Noto Sans Myanmar",
+                 "Myanmar Text",
+                 sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 2.1;
+    color: #334155;
+    letter-spacing: normal;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 768px) {
+    #nx-campus-gallery .nxv-intro {
+        margin: 18px 0 28px;
+    }
+
+    #nx-campus-gallery .nxv-intro p {
+        font-size: 15px;
+        line-height: 2;
+    }
+}
