@@ -220,3 +220,65 @@ main :is(.service-link,.text-link,.nx-reel-button):hover {text-decoration:underl
  #scholarships .grant-body img {aspect-ratio:16/9;margin-bottom:12px}
  #header .brand-tagline {max-width:195px}
 }
+/* NEXORA AI – ALWAYS VISIBLE */
+
+body > a.floating-ai {
+    position: fixed !important;
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    bottom: 20px !important;
+    right: 20px !important;
+
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: #10243b !important;
+    color: #ffffff !important;
+
+    border: 1px solid #d5dce3 !important;
+    border-radius: 8px !important;
+
+    padding: 14px 20px !important;
+    z-index: 9998 !important;
+
+    transform: none !important;
+    animation: none !important;
+}
+
+body > a.floating-ai:hover {
+    background: #782b3b !important;
+}
+
+#back-to-top {
+    bottom: 90px !important;
+    right: 20px !important;
+}
+
+@media (max-width: 768px) {
+
+    body > a.floating-ai {
+        width: 50px !important;
+        height: 50px !important;
+        padding: 0 !important;
+        border-radius: 50% !important;
+        right: 15px !important;
+        bottom: 15px !important;
+    }
+
+    .floating-ai .nx-ai-label {
+        display: none !important;
+    }
+
+    .floating-ai svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    #back-to-top {
+        bottom: 80px !important;
+        right: 15px !important;
+    }
+}

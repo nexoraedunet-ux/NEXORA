@@ -38,12 +38,7 @@
   update();
 })();
 // Keep the shortcut off the text in lower sections.
-const shortcut = document.querySelector('.floating-ai');
-if (shortcut && 'IntersectionObserver' in window) {
-  new IntersectionObserver(([entry]) => {
-    shortcut.hidden = !entry.isIntersecting;
-  }).observe(document.getElementById('home'));
-}
+
 window.addEventListener('load', () => {
   const prepare = document.querySelector('#applications a[href$="admissions.html#prepare"]');
   if (prepare) {
